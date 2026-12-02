@@ -13,8 +13,8 @@ out=[]
 for k,o,d,r,alert in TRIPS:
     url=f"https://www.google.com/travel/flights?q=Flights%20from%20{o}%20to%20TYO%20on%20{d}%20through%20{r}%20economy&curr=EUR&hl=en&gl=PT"
     pages=[]
-    for attempt in (range(10) if REACHABLE else []):
-        if len(pages)>=2: break
+    for attempt in (range(12) if REACHABLE else []):
+        if len(pages)>=3: break
         if attempt: time.sleep(5)
         try:
             p=subprocess.run(["curl","-s","--max-time","40","-A",UA,"-H","Accept-Language: en","-b",COOKIE,url],
