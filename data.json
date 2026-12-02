@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:11",
+ "updated": "2026-12-02T11:13+00:00",
  "date": "2026-12-02",
  "trips": [
   {
@@ -10,8 +10,8 @@
    "alert_eur": 960,
    "ok": true,
    "pages_fetched": 2,
-   "n_offers": 14,
-   "avg_to_japan_min": 1342,
+   "n_offers": 15,
+   "avg_to_japan_min": 1385,
    "cheapest": {
     "price": 951,
     "airline": "British Airways",
@@ -35,20 +35,32 @@
    "alert_eur": 960,
    "ok": true,
    "pages_fetched": 2,
-   "n_offers": 9,
-   "avg_to_japan_min": 1092,
+   "n_offers": 11,
+   "avg_to_japan_min": 1135,
    "cheapest": {
-    "price": 1018,
-    "airline": "British Airways",
+    "price": 1118,
+    "airline": "British Airways and JAL",
     "dep": "7:20 AM",
-    "arrives": "10:55 AM April 9",
-    "to_japan_min": 1175,
+    "arrives": "5:20 PM April 9",
+    "to_japan_min": 1560,
     "stops": "1 stop",
     "layovers": [
-     "2 hr 45 min Heathrow Airport"
+     "9 hr Heathrow Airport"
     ]
    },
-   "faster_alt": [],
+   "faster_alt": [
+    {
+     "price": 1153,
+     "airline": "British Airways",
+     "dep": "7:20 AM",
+     "arrives": "10:55 AM April 9",
+     "to_japan_min": 1175,
+     "stops": "1 stop",
+     "layovers": [
+      "2 hr 45 min Heathrow Airport"
+     ]
+    }
+   ],
    "under_alert": false,
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20TYO%20on%202027-04-08%20through%202027-04-27%20economy&curr=EUR&hl=en&gl=PT"
   },
@@ -60,8 +72,8 @@
    "alert_eur": 936,
    "ok": true,
    "pages_fetched": 2,
-   "n_offers": 11,
-   "avg_to_japan_min": 1166,
+   "n_offers": 13,
+   "avg_to_japan_min": 1170,
    "cheapest": {
     "price": 983,
     "airline": "British Airways",
@@ -85,8 +97,8 @@
    "alert_eur": 936,
    "ok": true,
    "pages_fetched": 2,
-   "n_offers": 9,
-   "avg_to_japan_min": 1198,
+   "n_offers": 11,
+   "avg_to_japan_min": 1196,
    "cheapest": {
     "price": 948,
     "airline": "British Airways",
@@ -110,8 +122,8 @@
    "alert_eur": 1140,
    "ok": true,
    "pages_fetched": 2,
-   "n_offers": 8,
-   "avg_to_japan_min": 1154,
+   "n_offers": 12,
+   "avg_to_japan_min": 1296,
    "cheapest": {
     "price": 1033,
     "airline": "Lufthansa and ANA",
