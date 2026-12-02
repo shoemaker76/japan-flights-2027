@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:13+00:00",
+ "updated": "2026-12-02T11:14+00:00",
  "date": "2026-12-02",
  "trips": [
   {
@@ -9,7 +9,7 @@
    "ret": "2027-04-20",
    "alert_eur": 960,
    "ok": true,
-   "pages_fetched": 2,
+   "pages_fetched": 3,
    "n_offers": 15,
    "avg_to_japan_min": 1385,
    "cheapest": {
@@ -34,7 +34,7 @@
    "ret": "2027-04-27",
    "alert_eur": 960,
    "ok": true,
-   "pages_fetched": 2,
+   "pages_fetched": 3,
    "n_offers": 11,
    "avg_to_japan_min": 1135,
    "cheapest": {
@@ -71,7 +71,7 @@
    "ret": "2027-05-04",
    "alert_eur": 936,
    "ok": true,
-   "pages_fetched": 2,
+   "pages_fetched": 3,
    "n_offers": 13,
    "avg_to_japan_min": 1170,
    "cheapest": {
@@ -96,7 +96,7 @@
    "ret": "2027-05-11",
    "alert_eur": 936,
    "ok": true,
-   "pages_fetched": 2,
+   "pages_fetched": 3,
    "n_offers": 11,
    "avg_to_japan_min": 1196,
    "cheapest": {
@@ -121,7 +121,7 @@
    "ret": "2027-05-04",
    "alert_eur": 1140,
    "ok": true,
-   "pages_fetched": 2,
+   "pages_fetched": 3,
    "n_offers": 12,
    "avg_to_japan_min": 1296,
    "cheapest": {
