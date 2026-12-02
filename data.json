@@ -1,0 +1,131 @@
+{
+ "updated": "2026-12-02T11:11",
+ "date": "2026-12-02",
+ "trips": [
+  {
+   "trip": "A",
+   "origin": "LIS",
+   "out": "2027-04-01",
+   "ret": "2027-04-20",
+   "alert_eur": 960,
+   "ok": true,
+   "pages_fetched": 2,
+   "n_offers": 14,
+   "avg_to_japan_min": 1342,
+   "cheapest": {
+    "price": 951,
+    "airline": "British Airways",
+    "dep": "6:45 PM",
+    "arrives": "7:00 AM April 3",
+    "to_japan_min": 1695,
+    "stops": "1 stop",
+    "layovers": [
+     "11 hr 55 min Heathrow Airport"
+    ]
+   },
+   "faster_alt": [],
+   "under_alert": true,
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20TYO%20on%202027-04-01%20through%202027-04-20%20economy&curr=EUR&hl=en&gl=PT"
+  },
+  {
+   "trip": "B",
+   "origin": "LIS",
+   "out": "2027-04-08",
+   "ret": "2027-04-27",
+   "alert_eur": 960,
+   "ok": true,
+   "pages_fetched": 2,
+   "n_offers": 9,
+   "avg_to_japan_min": 1092,
+   "cheapest": {
+    "price": 1018,
+    "airline": "British Airways",
+    "dep": "7:20 AM",
+    "arrives": "10:55 AM April 9",
+    "to_japan_min": 1175,
+    "stops": "1 stop",
+    "layovers": [
+     "2 hr 45 min Heathrow Airport"
+    ]
+   },
+   "faster_alt": [],
+   "under_alert": false,
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20TYO%20on%202027-04-08%20through%202027-04-27%20economy&curr=EUR&hl=en&gl=PT"
+  },
+  {
+   "trip": "C",
+   "origin": "LIS",
+   "out": "2027-04-15",
+   "ret": "2027-05-04",
+   "alert_eur": 936,
+   "ok": true,
+   "pages_fetched": 2,
+   "n_offers": 11,
+   "avg_to_japan_min": 1166,
+   "cheapest": {
+    "price": 983,
+    "airline": "British Airways",
+    "dep": "7:20 AM",
+    "arrives": "10:55 AM April 16",
+    "to_japan_min": 1175,
+    "stops": "1 stop",
+    "layovers": [
+     "2 hr 45 min Heathrow Airport"
+    ]
+   },
+   "faster_alt": [],
+   "under_alert": false,
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20TYO%20on%202027-04-15%20through%202027-05-04%20economy&curr=EUR&hl=en&gl=PT"
+  },
+  {
+   "trip": "D",
+   "origin": "LIS",
+   "out": "2027-04-22",
+   "ret": "2027-05-11",
+   "alert_eur": 936,
+   "ok": true,
+   "pages_fetched": 2,
+   "n_offers": 9,
+   "avg_to_japan_min": 1198,
+   "cheapest": {
+    "price": 948,
+    "airline": "British Airways",
+    "dep": "7:20 AM",
+    "arrives": "10:55 AM April 23",
+    "to_japan_min": 1175,
+    "stops": "1 stop",
+    "layovers": [
+     "2 hr 45 min Heathrow Airport"
+    ]
+   },
+   "faster_alt": [],
+   "under_alert": false,
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20TYO%20on%202027-04-22%20through%202027-05-11%20economy&curr=EUR&hl=en&gl=PT"
+  },
+  {
+   "trip": "E",
+   "origin": "OPO",
+   "out": "2027-04-15",
+   "ret": "2027-05-04",
+   "alert_eur": 1140,
+   "ok": true,
+   "pages_fetched": 2,
+   "n_offers": 8,
+   "avg_to_japan_min": 1154,
+   "cheapest": {
+    "price": 1033,
+    "airline": "Lufthansa and ANA",
+    "dep": "6:20 AM",
+    "arrives": "6:55 AM April 16",
+    "to_japan_min": 995,
+    "stops": "1 stop",
+    "layovers": [
+     "1 hr 5 min Munich International Airport"
+    ]
+   },
+   "faster_alt": [],
+   "under_alert": true,
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20OPO%20to%20TYO%20on%202027-04-15%20through%202027-05-04%20economy&curr=EUR&hl=en&gl=PT"
+  }
+ ]
+}
