@@ -47,6 +47,6 @@ for k,o,d,r,alert in TRIPS:
     else:
         avg=None; best=None; alt=[]
     out.append(dict(trip=k,origin=o,out=d,ret=r,alert_eur=alert,ok=bool(offers),pages_fetched=len(pages),
-                    n_offers=len(offers),avg_to_japan_min=avg,cheapest=best,faster_alt=alt,
+                    n_offers=len(offers),offers=sorted(offers,key=lambda x:x["price"]),avg_to_japan_min=avg,cheapest=best,faster_alt=alt,
                     under_alert=bool(best and best["price"]<alert),link=url))
 print(json.dumps(out,indent=1,ensure_ascii=False))
