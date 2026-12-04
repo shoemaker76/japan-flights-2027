@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:54",
+ "updated": "2026-12-04T12:00",
  "date": "2026-12-04",
  "trips": [
   {
@@ -24,6 +24,17 @@
      ]
     },
     {
+     "price": 973,
+     "airline": "British Airways",
+     "dep": "4:30 PM",
+     "arrives": "7:00 AM April 3",
+     "to_japan_min": 1830,
+     "stops": "1 stop",
+     "layovers": [
+      "14 hr 10 min Heathrow Airport"
+     ]
+    },
+    {
      "price": 1232,
      "airline": "British Airways",
      "dep": "7:20 AM",
@@ -32,17 +43,6 @@
      "stops": "1 stop",
      "layovers": [
       "2 hr 45 min Heathrow Airport"
-     ]
-    },
-    {
-     "price": 1342,
-     "airline": "Tap Air Portugal and ITA",
-     "dep": "8:00 AM",
-     "arrives": "10:25 AM April 2",
-     "to_japan_min": 1105,
-     "stops": "1 stop",
-     "layovers": [
-      "2 hr 55 min Leonardo da Vinci International Airport"
      ]
     },
     {
@@ -57,40 +57,7 @@
      ]
     },
     {
-     "price": 1358,
-     "airline": "Iberia",
-     "dep": "4:45 PM",
-     "arrives": "5:25 PM April 2",
-     "to_japan_min": 1000,
-     "stops": "1 stop",
-     "layovers": [
-      "1 hr Adolfo Suárez Madrid-Barajas Airport"
-     ]
-    },
-    {
-     "price": 1366,
-     "airline": "Finnair",
-     "dep": "4:35 PM",
-     "arrives": "1:05 PM April 3",
-     "to_japan_min": 2190,
-     "stops": "1 stop",
-     "layovers": [
-      "18 hr 35 min Helsinki Airport"
-     ]
-    },
-    {
-     "price": 1373,
-     "airline": "Lufthansa",
-     "dep": "6:15 AM",
-     "arrives": "7:50 AM April 2",
-     "to_japan_min": 1055,
-     "stops": "1 stop",
-     "layovers": [
-      "2 hr 10 min Munich International Airport"
-     ]
-    },
-    {
-     "price": 1384,
+     "price": 1356,
      "airline": "SWISS",
      "dep": "5:55 AM",
      "arrives": "9:15 AM April 2",
@@ -101,14 +68,25 @@
      ]
     },
     {
-     "price": 1397,
-     "airline": "Tap Air Portugal and ANA",
-     "dep": "2:30 PM",
-     "arrives": "4:55 PM April 2",
-     "to_japan_min": 1105,
+     "price": 1381,
+     "airline": "Lufthansa",
+     "dep": "5:05 AM",
+     "arrives": "9:30 AM April 2",
+     "to_japan_min": 1225,
      "stops": "1 stop",
      "layovers": [
-      "2 hr 5 min Frankfurt Airport"
+      "4 hr 35 min Frankfurt Airport"
+     ]
+    },
+    {
+     "price": 1401,
+     "airline": "Tap Air Portugal and Lufthansa",
+     "dep": "2:30 PM",
+     "arrives": "9:30 AM April 3",
+     "to_japan_min": 2100,
+     "stops": "1 stop",
+     "layovers": [
+      "19 hr 5 min Frankfurt Airport"
      ]
     },
     {
@@ -123,14 +101,14 @@
      ]
     },
     {
-     "price": 1467,
-     "airline": "Emirates",
-     "dep": "2:20 PM",
-     "arrives": "5:35 PM April 2",
-     "to_japan_min": 1155,
+     "price": 1415,
+     "airline": "Iberia",
+     "dep": "4:45 PM",
+     "arrives": "5:25 PM April 2",
+     "to_japan_min": 1000,
      "stops": "1 stop",
      "layovers": [
-      "1 hr 45 min Dubai International Airport"
+      "1 hr Adolfo Suárez Madrid-Barajas Airport"
      ]
     },
     {
@@ -145,7 +123,18 @@
      ]
     },
     {
-     "price": 1492,
+     "price": 1473,
+     "airline": "Lufthansa",
+     "dep": "6:15 AM",
+     "arrives": "7:50 AM April 2",
+     "to_japan_min": 1055,
+     "stops": "1 stop",
+     "layovers": [
+      "2 hr 10 min Munich International Airport"
+     ]
+    },
+    {
+     "price": 1477,
      "airline": "Lufthansa and ANA",
      "dep": "6:15 AM",
      "arrives": "6:55 AM April 2",
@@ -153,6 +142,17 @@
      "stops": "1 stop",
      "layovers": [
       "55 min Munich International Airport"
+     ]
+    },
+    {
+     "price": 1488,
+     "airline": "Tap Air Portugal and ANA",
+     "dep": "2:30 PM",
+     "arrives": "4:55 PM April 2",
+     "to_japan_min": 1105,
+     "stops": "1 stop",
+     "layovers": [
+      "2 hr 5 min Frankfurt Airport"
      ]
     },
     {
@@ -178,7 +178,7 @@
      ]
     }
    ],
-   "avg_to_japan_min": 1301,
+   "avg_to_japan_min": 1348,
    "cheapest": {
     "price": 973,
     "airline": "British Airways",
@@ -193,6 +193,265 @@
    "faster_alt": [],
    "under_alert": false,
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20TYO%20on%202027-04-01%20through%202027-04-20%20economy&curr=EUR&hl=en&gl=PT",
+   "price_history": [
+    [
+     "2026-10-04",
+     1117
+    ],
+    [
+     "2026-10-05",
+     1117
+    ],
+    [
+     "2026-10-06",
+     1008
+    ],
+    [
+     "2026-10-07",
+     1008
+    ],
+    [
+     "2026-10-08",
+     1008
+    ],
+    [
+     "2026-10-09",
+     1153
+    ],
+    [
+     "2026-10-10",
+     973
+    ],
+    [
+     "2026-10-11",
+     1118
+    ],
+    [
+     "2026-10-12",
+     973
+    ],
+    [
+     "2026-10-13",
+     1142
+    ],
+    [
+     "2026-10-14",
+     1112
+    ],
+    [
+     "2026-10-15",
+     1112
+    ],
+    [
+     "2026-10-16",
+     973
+    ],
+    [
+     "2026-10-17",
+     973
+    ],
+    [
+     "2026-10-18",
+     1103
+    ],
+    [
+     "2026-10-19",
+     1153
+    ],
+    [
+     "2026-10-20",
+     1204
+    ],
+    [
+     "2026-10-21",
+     1043
+    ],
+    [
+     "2026-10-22",
+     1043
+    ],
+    [
+     "2026-10-23",
+     1043
+    ],
+    [
+     "2026-10-24",
+     1043
+    ],
+    [
+     "2026-10-25",
+     1043
+    ],
+    [
+     "2026-10-26",
+     1043
+    ],
+    [
+     "2026-10-27",
+     1043
+    ],
+    [
+     "2026-10-28",
+     1043
+    ],
+    [
+     "2026-10-29",
+     1043
+    ],
+    [
+     "2026-10-30",
+     1043
+    ],
+    [
+     "2026-10-31",
+     1043
+    ],
+    [
+     "2026-11-01",
+     1043
+    ],
+    [
+     "2026-11-02",
+     1043
+    ],
+    [
+     "2026-11-03",
+     1043
+    ],
+    [
+     "2026-11-04",
+     1142
+    ],
+    [
+     "2026-11-05",
+     1096
+    ],
+    [
+     "2026-11-06",
+     1095
+    ],
+    [
+     "2026-11-07",
+     1095
+    ],
+    [
+     "2026-11-08",
+     1103
+    ],
+    [
+     "2026-11-09",
+     1103
+    ],
+    [
+     "2026-11-10",
+     1104
+    ],
+    [
+     "2026-11-11",
+     1142
+    ],
+    [
+     "2026-11-12",
+     1142
+    ],
+    [
+     "2026-11-13",
+     972
+    ],
+    [
+     "2026-11-14",
+     972
+    ],
+    [
+     "2026-11-15",
+     973
+    ],
+    [
+     "2026-11-16",
+     973
+    ],
+    [
+     "2026-11-17",
+     973
+    ],
+    [
+     "2026-11-18",
+     973
+    ],
+    [
+     "2026-11-19",
+     973
+    ],
+    [
+     "2026-11-20",
+     973
+    ],
+    [
+     "2026-11-21",
+     973
+    ],
+    [
+     "2026-11-22",
+     973
+    ],
+    [
+     "2026-11-23",
+     948
+    ],
+    [
+     "2026-11-24",
+     948
+    ],
+    [
+     "2026-11-25",
+     948
+    ],
+    [
+     "2026-11-26",
+     948
+    ],
+    [
+     "2026-11-27",
+     948
+    ],
+    [
+     "2026-11-28",
+     948
+    ],
+    [
+     "2026-11-29",
+     939
+    ],
+    [
+     "2026-11-30",
+     939
+    ],
+    [
+     "2026-12-01",
+     940
+    ],
+    [
+     "2026-12-02",
+     948
+    ],
+    [
+     "2026-12-03",
+     977
+    ],
+    [
+     "2026-12-04",
+     973
+    ]
+   ],
+   "typical_range": [
+    910,
+    1350
+   ],
+   "price_days": 30,
+   "price_src": "google_history",
+   "price_avg": 1000,
+   "price_min": 939,
+   "price_max": 1142,
    "cheapest_any": {
     "price": 973,
     "airline": "British Airways",
@@ -204,11 +463,7 @@
      "11 hr 55 min Heathrow Airport"
     ]
    },
-   "tracked_found": true,
-   "price_days": 2,
-   "price_avg": 1446,
-   "price_min": 951,
-   "price_max": 2697
+   "tracked_found": true
   },
   {
    "trip": "B",
@@ -216,23 +471,23 @@
    "out": "2027-04-08",
    "ret": "2027-04-27",
    "alert_eur": 960,
-   "ok": true,
+   "ok": false,
    "pages_fetched": 3,
-   "n_offers": 13,
+   "n_offers": 12,
    "offers": [
     {
      "price": 973,
      "airline": "British Airways",
-     "dep": "6:45 PM",
+     "dep": "4:30 PM",
      "arrives": "7:00 AM April 10",
-     "to_japan_min": 1695,
+     "to_japan_min": 1830,
      "stops": "1 stop",
      "layovers": [
-      "11 hr 55 min Heathrow Airport"
+      "14 hr 10 min Heathrow Airport"
      ]
     },
     {
-     "price": 1013,
+     "price": 1008,
      "airline": "British Airways",
      "dep": "7:20 AM",
      "arrives": "10:55 AM April 9",
@@ -240,17 +495,6 @@
      "stops": "1 stop",
      "layovers": [
       "2 hr 45 min Heathrow Airport"
-     ]
-    },
-    {
-     "price": 1018,
-     "airline": "British Airways and JAL",
-     "dep": "7:20 AM",
-     "arrives": "5:20 PM April 9",
-     "to_japan_min": 1560,
-     "stops": "1 stop",
-     "layovers": [
-      "9 hr Heathrow Airport"
      ]
     },
     {
@@ -265,7 +509,7 @@
      ]
     },
     {
-     "price": 1188,
+     "price": 1182,
      "airline": "British Airways and JAL",
      "dep": "3:00 PM",
      "arrives": "5:20 PM April 9",
@@ -299,6 +543,17 @@
      ]
     },
     {
+     "price": 1348,
+     "airline": "Iberia",
+     "dep": "4:45 PM",
+     "arrives": "5:25 PM April 9",
+     "to_japan_min": 1000,
+     "stops": "1 stop",
+     "layovers": [
+      "1 hr Adolfo Suárez Madrid-Barajas Airport"
+     ]
+    },
+    {
      "price": 1357,
      "airline": "Etihad",
      "dep": "8:55 AM",
@@ -307,17 +562,6 @@
      "stops": "1 stop",
      "layovers": [
       "1 hr 40 min Zayed International Airport"
-     ]
-    },
-    {
-     "price": 1366,
-     "airline": "Iberia",
-     "dep": "4:45 PM",
-     "arrives": "5:25 PM April 9",
-     "to_japan_min": 1000,
-     "stops": "1 stop",
-     "layovers": [
-      "1 hr Adolfo Suárez Madrid-Barajas Airport"
      ]
     },
     {
@@ -332,6 +576,17 @@
      ]
     },
     {
+     "price": 1435,
+     "airline": "Lufthansa",
+     "dep": "6:15 AM",
+     "arrives": "7:50 AM April 9",
+     "to_japan_min": 1055,
+     "stops": "1 stop",
+     "layovers": [
+      "2 hr 10 min Munich International Airport"
+     ]
+    },
+    {
      "price": 1450,
      "airline": "Tap Air Portugal and Lufthansa",
      "dep": "8:20 AM",
@@ -340,17 +595,6 @@
      "stops": "1 stop",
      "layovers": [
       "1 hr 15 min Frankfurt Airport"
-     ]
-    },
-    {
-     "price": 1510,
-     "airline": "Lufthansa",
-     "dep": "6:15 AM",
-     "arrives": "7:50 AM April 9",
-     "to_japan_min": 1055,
-     "stops": "1 stop",
-     "layovers": [
-      "2 hr 10 min Munich International Airport"
      ]
     },
     {
@@ -365,49 +609,282 @@
      ]
     }
    ],
-   "avg_to_japan_min": 1215,
-   "cheapest": {
-    "price": 973,
-    "airline": "British Airways",
-    "dep": "6:45 PM",
-    "arrives": "7:00 AM April 10",
-    "to_japan_min": 1695,
-    "stops": "1 stop",
-    "layovers": [
-     "11 hr 55 min Heathrow Airport"
-    ]
-   },
-   "faster_alt": [
-    {
-     "price": 1013,
-     "airline": "British Airways",
-     "dep": "7:20 AM",
-     "arrives": "10:55 AM April 9",
-     "to_japan_min": 1175,
-     "stops": "1 stop",
-     "layovers": [
-      "2 hr 45 min Heathrow Airport"
-     ]
-    }
-   ],
+   "avg_to_japan_min": 1198,
+   "cheapest": null,
+   "faster_alt": [],
    "under_alert": false,
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20TYO%20on%202027-04-08%20through%202027-04-27%20economy&curr=EUR&hl=en&gl=PT",
+   "price_history": [
+    [
+     "2026-10-04",
+     1142
+    ],
+    [
+     "2026-10-05",
+     1142
+    ],
+    [
+     "2026-10-06",
+     1142
+    ],
+    [
+     "2026-10-07",
+     1142
+    ],
+    [
+     "2026-10-08",
+     1142
+    ],
+    [
+     "2026-10-09",
+     1142
+    ],
+    [
+     "2026-10-10",
+     1142
+    ],
+    [
+     "2026-10-11",
+     1197
+    ],
+    [
+     "2026-10-12",
+     1197
+    ],
+    [
+     "2026-10-13",
+     1197
+    ],
+    [
+     "2026-10-14",
+     1197
+    ],
+    [
+     "2026-10-15",
+     1197
+    ],
+    [
+     "2026-10-16",
+     1143
+    ],
+    [
+     "2026-10-17",
+     1142
+    ],
+    [
+     "2026-10-18",
+     973
+    ],
+    [
+     "2026-10-19",
+     1068
+    ],
+    [
+     "2026-10-20",
+     1068
+    ],
+    [
+     "2026-10-21",
+     988
+    ],
+    [
+     "2026-10-22",
+     1143
+    ],
+    [
+     "2026-10-23",
+     1143
+    ],
+    [
+     "2026-10-24",
+     1143
+    ],
+    [
+     "2026-10-25",
+     1119
+    ],
+    [
+     "2026-10-26",
+     1119
+    ],
+    [
+     "2026-10-27",
+     1119
+    ],
+    [
+     "2026-10-28",
+     1119
+    ],
+    [
+     "2026-10-29",
+     1119
+    ],
+    [
+     "2026-10-30",
+     1119
+    ],
+    [
+     "2026-10-31",
+     1119
+    ],
+    [
+     "2026-11-01",
+     1117
+    ],
+    [
+     "2026-11-02",
+     972
+    ],
+    [
+     "2026-11-03",
+     1067
+    ],
+    [
+     "2026-11-04",
+     1118
+    ],
+    [
+     "2026-11-05",
+     1053
+    ],
+    [
+     "2026-11-06",
+     1053
+    ],
+    [
+     "2026-11-07",
+     1054
+    ],
+    [
+     "2026-11-08",
+     1054
+    ],
+    [
+     "2026-11-09",
+     1054
+    ],
+    [
+     "2026-11-10",
+     1054
+    ],
+    [
+     "2026-11-11",
+     1054
+    ],
+    [
+     "2026-11-12",
+     1054
+    ],
+    [
+     "2026-11-13",
+     1054
+    ],
+    [
+     "2026-11-14",
+     947
+    ],
+    [
+     "2026-11-15",
+     947
+    ],
+    [
+     "2026-11-16",
+     947
+    ],
+    [
+     "2026-11-17",
+     947
+    ],
+    [
+     "2026-11-18",
+     948
+    ],
+    [
+     "2026-11-19",
+     948
+    ],
+    [
+     "2026-11-20",
+     948
+    ],
+    [
+     "2026-11-21",
+     948
+    ],
+    [
+     "2026-11-22",
+     948
+    ],
+    [
+     "2026-11-23",
+     948
+    ],
+    [
+     "2026-11-24",
+     948
+    ],
+    [
+     "2026-11-25",
+     948
+    ],
+    [
+     "2026-11-26",
+     948
+    ],
+    [
+     "2026-11-27",
+     948
+    ],
+    [
+     "2026-11-28",
+     948
+    ],
+    [
+     "2026-11-29",
+     948
+    ],
+    [
+     "2026-11-30",
+     973
+    ],
+    [
+     "2026-12-01",
+     973
+    ],
+    [
+     "2026-12-02",
+     973
+    ],
+    [
+     "2026-12-03",
+     1078
+    ],
+    [
+     "2026-12-04",
+     973
+    ]
+   ],
+   "typical_range": [
+    910,
+    1350
+   ],
+   "price_days": 30,
+   "price_src": "google_history",
+   "price_avg": 987,
+   "price_min": 947,
+   "price_max": 1078,
    "cheapest_any": {
     "price": 973,
     "airline": "British Airways",
-    "dep": "6:45 PM",
+    "dep": "4:30 PM",
     "arrives": "7:00 AM April 10",
-    "to_japan_min": 1695,
+    "to_japan_min": 1830,
     "stops": "1 stop",
     "layovers": [
-     "11 hr 55 min Heathrow Airport"
+     "14 hr 10 min Heathrow Airport"
     ]
    },
-   "tracked_found": true,
-   "price_days": 2,
-   "price_avg": 1316,
-   "price_min": 973,
-   "price_max": 1732
+   "tracked_found": false
   },
   {
    "trip": "C",
@@ -417,8 +894,19 @@
    "alert_eur": 936,
    "ok": false,
    "pages_fetched": 3,
-   "n_offers": 12,
+   "n_offers": 10,
    "offers": [
+    {
+     "price": 1046,
+     "airline": "Tap Air Portugal and Lufthansa",
+     "dep": "8:20 AM",
+     "arrives": "9:30 AM April 16",
+     "to_japan_min": 1030,
+     "stops": "1 stop",
+     "layovers": [
+      "1 hr 15 min Frankfurt Airport"
+     ]
+    },
     {
      "price": 1051,
      "airline": "Iberia and Finnair",
@@ -432,18 +920,7 @@
      ]
     },
     {
-     "price": 1055,
-     "airline": "Tap Air Portugal and Lufthansa",
-     "dep": "8:20 AM",
-     "arrives": "9:30 AM April 16",
-     "to_japan_min": 1030,
-     "stops": "1 stop",
-     "layovers": [
-      "1 hr 15 min Frankfurt Airport"
-     ]
-    },
-    {
-     "price": 1055,
+     "price": 1054,
      "airline": "Lufthansa",
      "dep": "7:25 AM",
      "arrives": "9:30 AM April 16",
@@ -476,28 +953,6 @@
      ]
     },
     {
-     "price": 1103,
-     "airline": "Lufthansa and ANA",
-     "dep": "12:35 PM",
-     "arrives": "4:55 PM April 16",
-     "to_japan_min": 1220,
-     "stops": "1 stop",
-     "layovers": [
-      "4 hr 5 min Frankfurt Airport"
-     ]
-    },
-    {
-     "price": 1103,
-     "airline": "Tap Air Portugal and ANA",
-     "dep": "2:30 PM",
-     "arrives": "4:55 PM April 16",
-     "to_japan_min": 1105,
-     "stops": "1 stop",
-     "layovers": [
-      "2 hr 5 min Frankfurt Airport"
-     ]
-    },
-    {
      "price": 1110,
      "airline": "British Airways",
      "dep": "7:20 AM",
@@ -506,17 +961,6 @@
      "stops": "1 stop",
      "layovers": [
       "2 hr 45 min Heathrow Airport"
-     ]
-    },
-    {
-     "price": 1113,
-     "airline": "British Airways and JAL",
-     "dep": "7:20 AM",
-     "arrives": "5:20 PM April 16",
-     "to_japan_min": 1560,
-     "stops": "1 stop",
-     "layovers": [
-      "9 hr Heathrow Airport"
      ]
     },
     {
@@ -531,14 +975,25 @@
      ]
     },
     {
-     "price": 1141,
-     "airline": "SWISS",
-     "dep": "5:55 AM",
-     "arrives": "9:15 AM April 16",
-     "to_japan_min": 1160,
+     "price": 1123,
+     "airline": "British Airways and JAL",
+     "dep": "7:20 AM",
+     "arrives": "5:20 PM April 16",
+     "to_japan_min": 1560,
      "stops": "1 stop",
      "layovers": [
-      "3 hr 15 min Zurich Airport"
+      "9 hr Heathrow Airport"
+     ]
+    },
+    {
+     "price": 1255,
+     "airline": "Tap Air Portugal and ANA",
+     "dep": "2:30 PM",
+     "arrives": "4:55 PM April 16",
+     "to_japan_min": 1105,
+     "stops": "1 stop",
+     "layovers": [
+      "2 hr 5 min Frankfurt Airport"
      ]
     },
     {
@@ -553,17 +1008,282 @@
      ]
     }
    ],
-   "avg_to_japan_min": 1156,
+   "avg_to_japan_min": 1150,
    "cheapest": null,
    "faster_alt": [],
    "under_alert": false,
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20TYO%20on%202027-04-15%20through%202027-05-04%20economy&curr=EUR&hl=en&gl=PT",
-   "cheapest_any": null,
-   "tracked_found": false,
-   "price_days": 2,
-   "price_avg": 1146,
-   "price_min": 983,
-   "price_max": 1770
+   "price_history": [
+    [
+     "2026-10-04",
+     987
+    ],
+    [
+     "2026-10-05",
+     987
+    ],
+    [
+     "2026-10-06",
+     987
+    ],
+    [
+     "2026-10-07",
+     988
+    ],
+    [
+     "2026-10-08",
+     988
+    ],
+    [
+     "2026-10-09",
+     988
+    ],
+    [
+     "2026-10-10",
+     988
+    ],
+    [
+     "2026-10-11",
+     988
+    ],
+    [
+     "2026-10-12",
+     988
+    ],
+    [
+     "2026-10-13",
+     988
+    ],
+    [
+     "2026-10-14",
+     988
+    ],
+    [
+     "2026-10-15",
+     988
+    ],
+    [
+     "2026-10-16",
+     988
+    ],
+    [
+     "2026-10-17",
+     988
+    ],
+    [
+     "2026-10-18",
+     988
+    ],
+    [
+     "2026-10-19",
+     988
+    ],
+    [
+     "2026-10-20",
+     988
+    ],
+    [
+     "2026-10-21",
+     988
+    ],
+    [
+     "2026-10-22",
+     988
+    ],
+    [
+     "2026-10-23",
+     988
+    ],
+    [
+     "2026-10-24",
+     989
+    ],
+    [
+     "2026-10-25",
+     989
+    ],
+    [
+     "2026-10-26",
+     989
+    ],
+    [
+     "2026-10-27",
+     989
+    ],
+    [
+     "2026-10-28",
+     989
+    ],
+    [
+     "2026-10-29",
+     989
+    ],
+    [
+     "2026-10-30",
+     989
+    ],
+    [
+     "2026-10-31",
+     989
+    ],
+    [
+     "2026-11-01",
+     987
+    ],
+    [
+     "2026-11-02",
+     987
+    ],
+    [
+     "2026-11-03",
+     987
+    ],
+    [
+     "2026-11-04",
+     987
+    ],
+    [
+     "2026-11-05",
+     987
+    ],
+    [
+     "2026-11-06",
+     987
+    ],
+    [
+     "2026-11-07",
+     987
+    ],
+    [
+     "2026-11-08",
+     987
+    ],
+    [
+     "2026-11-09",
+     987
+    ],
+    [
+     "2026-11-10",
+     987
+    ],
+    [
+     "2026-11-11",
+     988
+    ],
+    [
+     "2026-11-12",
+     987
+    ],
+    [
+     "2026-11-13",
+     987
+    ],
+    [
+     "2026-11-14",
+     987
+    ],
+    [
+     "2026-11-15",
+     987
+    ],
+    [
+     "2026-11-16",
+     987
+    ],
+    [
+     "2026-11-17",
+     948
+    ],
+    [
+     "2026-11-18",
+     948
+    ],
+    [
+     "2026-11-19",
+     948
+    ],
+    [
+     "2026-11-20",
+     948
+    ],
+    [
+     "2026-11-21",
+     948
+    ],
+    [
+     "2026-11-22",
+     948
+    ],
+    [
+     "2026-11-23",
+     948
+    ],
+    [
+     "2026-11-24",
+     948
+    ],
+    [
+     "2026-11-25",
+     948
+    ],
+    [
+     "2026-11-26",
+     948
+    ],
+    [
+     "2026-11-27",
+     948
+    ],
+    [
+     "2026-11-28",
+     948
+    ],
+    [
+     "2026-11-29",
+     948
+    ],
+    [
+     "2026-11-30",
+     948
+    ],
+    [
+     "2026-12-01",
+     948
+    ],
+    [
+     "2026-12-02",
+     973
+    ],
+    [
+     "2026-12-03",
+     983
+    ],
+    [
+     "2026-12-04",
+     1046
+    ]
+   ],
+   "typical_range": [
+    910,
+    1350
+   ],
+   "price_days": 30,
+   "price_src": "google_history",
+   "price_avg": 969,
+   "price_min": 948,
+   "price_max": 1046,
+   "cheapest_any": {
+    "price": 1046,
+    "airline": "Tap Air Portugal and Lufthansa",
+    "dep": "8:20 AM",
+    "arrives": "9:30 AM April 16",
+    "to_japan_min": 1030,
+    "stops": "1 stop",
+    "layovers": [
+     "1 hr 15 min Frankfurt Airport"
+    ]
+   },
+   "tracked_found": false
   },
   {
    "trip": "D",
@@ -573,7 +1293,7 @@
    "alert_eur": 936,
    "ok": true,
    "pages_fetched": 3,
-   "n_offers": 10,
+   "n_offers": 9,
    "offers": [
     {
      "price": 948,
@@ -654,7 +1374,7 @@
      ]
     },
     {
-     "price": 1105,
+     "price": 1104,
      "airline": "SWISS",
      "dep": "5:55 AM",
      "arrives": "9:15 AM April 23",
@@ -662,17 +1382,6 @@
      "stops": "1 stop",
      "layovers": [
       "3 hr 15 min Zurich Airport"
-     ]
-    },
-    {
-     "price": 1153,
-     "airline": "Tap Air Portugal and ANA",
-     "dep": "2:30 PM",
-     "arrives": "4:55 PM April 23",
-     "to_japan_min": 1105,
-     "stops": "1 stop",
-     "layovers": [
-      "2 hr 5 min Frankfurt Airport"
      ]
     },
     {
@@ -702,6 +1411,265 @@
    "faster_alt": [],
    "under_alert": false,
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20TYO%20on%202027-04-22%20through%202027-05-11%20economy&curr=EUR&hl=en&gl=PT",
+   "price_history": [
+    [
+     "2026-10-04",
+     987
+    ],
+    [
+     "2026-10-05",
+     987
+    ],
+    [
+     "2026-10-06",
+     987
+    ],
+    [
+     "2026-10-07",
+     988
+    ],
+    [
+     "2026-10-08",
+     988
+    ],
+    [
+     "2026-10-09",
+     988
+    ],
+    [
+     "2026-10-10",
+     988
+    ],
+    [
+     "2026-10-11",
+     988
+    ],
+    [
+     "2026-10-12",
+     988
+    ],
+    [
+     "2026-10-13",
+     988
+    ],
+    [
+     "2026-10-14",
+     988
+    ],
+    [
+     "2026-10-15",
+     988
+    ],
+    [
+     "2026-10-16",
+     988
+    ],
+    [
+     "2026-10-17",
+     988
+    ],
+    [
+     "2026-10-18",
+     988
+    ],
+    [
+     "2026-10-19",
+     988
+    ],
+    [
+     "2026-10-20",
+     988
+    ],
+    [
+     "2026-10-21",
+     988
+    ],
+    [
+     "2026-10-22",
+     988
+    ],
+    [
+     "2026-10-23",
+     988
+    ],
+    [
+     "2026-10-24",
+     989
+    ],
+    [
+     "2026-10-25",
+     989
+    ],
+    [
+     "2026-10-26",
+     989
+    ],
+    [
+     "2026-10-27",
+     989
+    ],
+    [
+     "2026-10-28",
+     989
+    ],
+    [
+     "2026-10-29",
+     989
+    ],
+    [
+     "2026-10-30",
+     989
+    ],
+    [
+     "2026-10-31",
+     989
+    ],
+    [
+     "2026-11-01",
+     987
+    ],
+    [
+     "2026-11-02",
+     987
+    ],
+    [
+     "2026-11-03",
+     987
+    ],
+    [
+     "2026-11-04",
+     987
+    ],
+    [
+     "2026-11-05",
+     987
+    ],
+    [
+     "2026-11-06",
+     987
+    ],
+    [
+     "2026-11-07",
+     987
+    ],
+    [
+     "2026-11-08",
+     987
+    ],
+    [
+     "2026-11-09",
+     987
+    ],
+    [
+     "2026-11-10",
+     987
+    ],
+    [
+     "2026-11-11",
+     988
+    ],
+    [
+     "2026-11-12",
+     987
+    ],
+    [
+     "2026-11-13",
+     987
+    ],
+    [
+     "2026-11-14",
+     987
+    ],
+    [
+     "2026-11-15",
+     987
+    ],
+    [
+     "2026-11-16",
+     987
+    ],
+    [
+     "2026-11-17",
+     948
+    ],
+    [
+     "2026-11-18",
+     948
+    ],
+    [
+     "2026-11-19",
+     948
+    ],
+    [
+     "2026-11-20",
+     948
+    ],
+    [
+     "2026-11-21",
+     948
+    ],
+    [
+     "2026-11-22",
+     948
+    ],
+    [
+     "2026-11-23",
+     948
+    ],
+    [
+     "2026-11-24",
+     948
+    ],
+    [
+     "2026-11-25",
+     948
+    ],
+    [
+     "2026-11-26",
+     948
+    ],
+    [
+     "2026-11-27",
+     948
+    ],
+    [
+     "2026-11-28",
+     948
+    ],
+    [
+     "2026-11-29",
+     948
+    ],
+    [
+     "2026-11-30",
+     948
+    ],
+    [
+     "2026-12-01",
+     948
+    ],
+    [
+     "2026-12-02",
+     948
+    ],
+    [
+     "2026-12-03",
+     948
+    ],
+    [
+     "2026-12-04",
+     948
+    ]
+   ],
+   "typical_range": [
+    910,
+    1350
+   ],
+   "price_days": 30,
+   "price_src": "google_history",
+   "price_avg": 964,
+   "price_min": 948,
+   "price_max": 988,
    "cheapest_any": {
     "price": 948,
     "airline": "British Airways",
@@ -713,11 +1681,7 @@
      "2 hr 45 min Heathrow Airport"
     ]
    },
-   "tracked_found": true,
-   "price_days": 2,
-   "price_avg": 1142,
-   "price_min": 948,
-   "price_max": 1939
+   "tracked_found": true
   },
   {
    "trip": "E",
@@ -727,7 +1691,7 @@
    "alert_eur": 1140,
    "ok": true,
    "pages_fetched": 3,
-   "n_offers": 12,
+   "n_offers": 10,
    "offers": [
     {
      "price": 1033,
@@ -786,7 +1750,7 @@
      ]
     },
     {
-     "price": 1135,
+     "price": 1151,
      "airline": "SWISS",
      "dep": "8:40 AM",
      "arrives": "9:15 AM April 16",
@@ -794,30 +1758,6 @@
      "stops": "1 stop",
      "layovers": [
       "1 hr Zurich Airport"
-     ]
-    },
-    {
-     "price": 1164,
-     "airline": "Lufthansa and ANA",
-     "dep": "11:05 AM",
-     "arrives": "4:55 PM April 16",
-     "to_japan_min": 1310,
-     "stops": "2 stops",
-     "layovers": [
-      "2 hr 5 min Munich International Airport",
-      "2 hr 45 min Frankfurt Airport"
-     ]
-    },
-    {
-     "price": 1215,
-     "airline": "Brussels Airlines, Lufthansa and ANA",
-     "dep": "12:55 PM",
-     "arrives": "4:55 PM April 16",
-     "to_japan_min": 1200,
-     "stops": "2 stops",
-     "layovers": [
-      "1 hr 50 min Brussels Airport",
-      "1 hr 40 min Frankfurt Airport"
      ]
     },
     {
@@ -832,14 +1772,14 @@
      ]
     },
     {
-     "price": 1282,
+     "price": 1332,
      "airline": "Lufthansa and ANA",
-     "dep": "12:00 PM",
-     "arrives": "4:55 PM April 16",
-     "to_japan_min": 1255,
+     "dep": "6:00 AM",
+     "arrives": "8:10 AM April 16",
+     "to_japan_min": 1090,
      "stops": "1 stop",
      "layovers": [
-      "5 hr Frankfurt Airport"
+      "2 hr 25 min Frankfurt Airport"
      ]
     },
     {
@@ -865,7 +1805,7 @@
      ]
     }
    ],
-   "avg_to_japan_min": 1280,
+   "avg_to_japan_min": 1268,
    "cheapest": {
     "price": 1033,
     "airline": "Lufthansa and ANA",
@@ -880,6 +1820,265 @@
    "faster_alt": [],
    "under_alert": true,
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20OPO%20to%20TYO%20on%202027-04-15%20through%202027-05-04%20economy&curr=EUR&hl=en&gl=PT",
+   "price_history": [
+    [
+     "2026-10-04",
+     995
+    ],
+    [
+     "2026-10-05",
+     995
+    ],
+    [
+     "2026-10-06",
+     995
+    ],
+    [
+     "2026-10-07",
+     996
+    ],
+    [
+     "2026-10-08",
+     996
+    ],
+    [
+     "2026-10-09",
+     996
+    ],
+    [
+     "2026-10-10",
+     996
+    ],
+    [
+     "2026-10-11",
+     996
+    ],
+    [
+     "2026-10-12",
+     996
+    ],
+    [
+     "2026-10-13",
+     996
+    ],
+    [
+     "2026-10-14",
+     996
+    ],
+    [
+     "2026-10-15",
+     996
+    ],
+    [
+     "2026-10-16",
+     997
+    ],
+    [
+     "2026-10-17",
+     996
+    ],
+    [
+     "2026-10-18",
+     996
+    ],
+    [
+     "2026-10-19",
+     996
+    ],
+    [
+     "2026-10-20",
+     1071
+    ],
+    [
+     "2026-10-21",
+     1071
+    ],
+    [
+     "2026-10-22",
+     1071
+    ],
+    [
+     "2026-10-23",
+     1072
+    ],
+    [
+     "2026-10-24",
+     1072
+    ],
+    [
+     "2026-10-25",
+     1072
+    ],
+    [
+     "2026-10-26",
+     1072
+    ],
+    [
+     "2026-10-27",
+     1037
+    ],
+    [
+     "2026-10-28",
+     1037
+    ],
+    [
+     "2026-10-29",
+     1037
+    ],
+    [
+     "2026-10-30",
+     1037
+    ],
+    [
+     "2026-10-31",
+     1001
+    ],
+    [
+     "2026-11-01",
+     1030
+    ],
+    [
+     "2026-11-02",
+     1030
+    ],
+    [
+     "2026-11-03",
+     997
+    ],
+    [
+     "2026-11-04",
+     996
+    ],
+    [
+     "2026-11-05",
+     1030
+    ],
+    [
+     "2026-11-06",
+     1030
+    ],
+    [
+     "2026-11-07",
+     1030
+    ],
+    [
+     "2026-11-08",
+     1030
+    ],
+    [
+     "2026-11-09",
+     1030
+    ],
+    [
+     "2026-11-10",
+     1030
+    ],
+    [
+     "2026-11-11",
+     1041
+    ],
+    [
+     "2026-11-12",
+     1046
+    ],
+    [
+     "2026-11-13",
+     1033
+    ],
+    [
+     "2026-11-14",
+     1033
+    ],
+    [
+     "2026-11-15",
+     1033
+    ],
+    [
+     "2026-11-16",
+     1033
+    ],
+    [
+     "2026-11-17",
+     1037
+    ],
+    [
+     "2026-11-18",
+     1033
+    ],
+    [
+     "2026-11-19",
+     1037
+    ],
+    [
+     "2026-11-20",
+     998
+    ],
+    [
+     "2026-11-21",
+     997
+    ],
+    [
+     "2026-11-22",
+     1032
+    ],
+    [
+     "2026-11-23",
+     1032
+    ],
+    [
+     "2026-11-24",
+     1032
+    ],
+    [
+     "2026-11-25",
+     997
+    ],
+    [
+     "2026-11-26",
+     997
+    ],
+    [
+     "2026-11-27",
+     998
+    ],
+    [
+     "2026-11-28",
+     997
+    ],
+    [
+     "2026-11-29",
+     1037
+    ],
+    [
+     "2026-11-30",
+     1037
+    ],
+    [
+     "2026-12-01",
+     1037
+    ],
+    [
+     "2026-12-02",
+     1033
+    ],
+    [
+     "2026-12-03",
+     1033
+    ],
+    [
+     "2026-12-04",
+     1033
+    ]
+   ],
+   "typical_range": [
+    970,
+    1550
+   ],
+   "price_days": 30,
+   "price_src": "google_history",
+   "price_avg": 1027,
+   "price_min": 997,
+   "price_max": 1046,
    "cheapest_any": {
     "price": 1033,
     "airline": "Lufthansa and ANA",
@@ -891,11 +2090,7 @@
      "1 hr 5 min Munich International Airport"
     ]
    },
-   "tracked_found": true,
-   "price_days": 2,
-   "price_avg": 1202,
-   "price_min": 1033,
-   "price_max": 1647
+   "tracked_found": true
   }
  ]
 }

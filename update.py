@@ -47,8 +47,16 @@ cutoff = (now.date() - datetime.timedelta(days=WINDOW - 1)).isoformat()
 window_days = sorted(d for d in history if d >= cutoff)
 
 for t in data:
-    prices = [p for d in window_days for p in history[d].get(t["trip"], [])]
-    t["price_days"] = sum(1 for d in window_days if history[d].get(t["trip"]))
+    # Preferred: Google's own price history for this search (lowest price of any airline, per day).
+    gh = [p for d, p in t.get("price_history") or [] if d >= cutoff]
+    if len(gh) >= 7:
+        prices = gh
+        t["price_days"] = len(gh)
+        t["price_src"] = "google_history"
+    else:  # fallback: every offer we saved ourselves in history.json
+        prices = [p for d in window_days for p in history[d].get(t["trip"], [])]
+        t["price_days"] = sum(1 for d in window_days if history[d].get(t["trip"]))
+        t["price_src"] = "own_history"
     t["price_avg"] = round(sum(prices) / len(prices)) if prices else None
     t["price_min"] = min(prices) if prices else None
     t["price_max"] = max(prices) if prices else None
@@ -90,7 +98,10 @@ for t in data:
     if t["price_avg"]:
         val = t["cheapest"]["price"] if t["ok"] else ""
         nd = t["price_days"]
-        leg = f'Round trip · avg of last {nd} day{"s" if nd != 1 else ""}' if nd < WINDOW else f"Round trip · 30-day avg"
+        if t["price_src"] == "google_history":
+            leg = f"Round trip · vs last {nd} days"
+        else:
+            leg = f'Round trip · avg of last {nd} day{"s" if nd != 1 else ""} (own data)'
         meter = (f'<div class="meter" data-kind="eur" data-leg="{leg}" data-val="{val}" data-avg="{t["price_avg"]}" '
                  f'data-min="{t["price_min"]}" data-max="{t["price_max"]}"></div>')
     else:

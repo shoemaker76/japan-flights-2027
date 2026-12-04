@@ -1,4 +1,4 @@
-import re, subprocess, json, html, time
+import re, subprocess, json, html, time, datetime
 TRIPS = [("A","LIS","2027-04-01","2027-04-20",960),("B","LIS","2027-04-08","2027-04-27",960),
          ("C","LIS","2027-04-15","2027-05-04",936),("D","LIS","2027-04-22","2027-05-11",936),
          ("E","OPO","2027-04-15","2027-05-04",1140)]
@@ -38,6 +38,14 @@ for k,o,d,r,alert in TRIPS:
                               arrives=(arr.group(2)+" "+arr.group(3)) if arr else "",
                               to_japan_min=dur,stops=stops.group(1) if stops else "",
                               layovers=[f"{a} {b}" for a,b in lay])
+    # Google's "Price history for this search": the lowest price (any airline) for each of the last ~61 days,
+    # plus its "typical" price range. Timestamps are local midnight in ms; +3h then UTC date gives the day.
+    hist=[]; typical=None
+    hm_=re.search(r'\[null,(\d+)\],\[null,(\d+)\],\[null,(-?\d+)\],\[null,(\d+)\],\[null,(\d+)\],\d+,null,null,null,\[\[(\[\d{13},\d+\](?:,\[\d{13},\d+\])*)\]',page)
+    if hm_:
+        typical=[int(hm_.group(4)),int(hm_.group(5))]
+        hist=[[datetime.datetime.fromtimestamp(int(a)/1000+3*3600,datetime.timezone.utc).date().isoformat(),int(b)]
+              for a,b in re.findall(r'\[(\d{13}),(\d+)\]',hm_.group(6))]
     offers=list(best_by_key.values())
     if offers:
         avg=round(sum(x["to_japan_min"] for x in offers)/len(offers))
@@ -48,5 +56,6 @@ for k,o,d,r,alert in TRIPS:
         avg=None; best=None; alt=[]
     out.append(dict(trip=k,origin=o,out=d,ret=r,alert_eur=alert,ok=bool(offers),pages_fetched=len(pages),
                     n_offers=len(offers),offers=sorted(offers,key=lambda x:x["price"]),avg_to_japan_min=avg,cheapest=best,faster_alt=alt,
-                    under_alert=bool(best and best["price"]<alert),link=url))
+                    under_alert=bool(best and best["price"]<alert),link=url,
+                    price_history=hist,typical_range=typical))
 print(json.dumps(out,indent=1,ensure_ascii=False))
