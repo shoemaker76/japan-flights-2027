@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:47+00:00",
+ "updated": "2026-12-04T10:21",
  "date": "2026-12-04",
  "trips": [
   {
@@ -204,7 +204,10 @@
      "11 hr 55 min Heathrow Airport"
     ]
    },
-   "tracked_found": true
+   "tracked_found": true,
+   "price_avg": 1484,
+   "price_min": 973,
+   "price_max": 2697
   },
   {
    "trip": "B",
@@ -399,7 +402,10 @@
      "11 hr 55 min Heathrow Airport"
     ]
    },
-   "tracked_found": true
+   "tracked_found": true,
+   "price_avg": 1287,
+   "price_min": 973,
+   "price_max": 1732
   },
   {
    "trip": "C",
@@ -550,19 +556,11 @@
    "faster_alt": [],
    "under_alert": false,
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20TYO%20on%202027-04-15%20through%202027-05-04%20economy&curr=EUR&hl=en&gl=PT",
-   "cheapest_any": {
-    "price": 1051,
-    "airline": "Iberia and Finnair",
-    "dep": "6:35 AM",
-    "arrives": "1:05 PM April 16",
-    "to_japan_min": 1350,
-    "stops": "2 stops",
-    "layovers": [
-     "1 hr 15 min Adolfo Suárez Madrid-Barajas Airport",
-     "2 hr 20 min Helsinki Airport"
-    ]
-   },
-   "tracked_found": false
+   "cheapest_any": null,
+   "tracked_found": false,
+   "price_avg": 1151,
+   "price_min": 1051,
+   "price_max": 1770
   },
   {
    "trip": "D",
@@ -712,7 +710,10 @@
      "2 hr 45 min Heathrow Airport"
     ]
    },
-   "tracked_found": true
+   "tracked_found": true,
+   "price_avg": 1140,
+   "price_min": 948,
+   "price_max": 1939
   },
   {
    "trip": "E",
@@ -886,7 +887,10 @@
      "1 hr 5 min Munich International Airport"
     ]
    },
-   "tracked_found": true
+   "tracked_found": true,
+   "price_avg": 1206,
+   "price_min": 1033,
+   "price_max": 1647
   }
  ]
 }

@@ -20,7 +20,11 @@ TRACKED = {
     "E": ("Lufthansa", "6:20 AM", 995),          # LH1789+NH218
 }
 
-data = json.loads(subprocess.run([sys.executable, "gf.py"], capture_output=True, text=True, check=True).stdout)
+import os
+if os.environ.get("GF_JSON"):  # local preview: reuse saved gf.py output instead of fetching
+    data = json.load(open(os.environ["GF_JSON"], encoding="utf-8"))
+else:
+    data = json.loads(subprocess.run([sys.executable, "gf.py"], capture_output=True, text=True, check=True).stdout)
 
 def tracked_offer(t):
     airline, dep, dur = TRACKED[t["trip"]]
@@ -30,6 +34,10 @@ def tracked_offer(t):
     return None
 
 for t in data:
+    prices = [x["price"] for x in t.get("offers", [])]
+    t["price_avg"] = round(sum(prices) / len(prices)) if prices else None
+    t["price_min"] = min(prices) if prices else None
+    t["price_max"] = max(prices) if prices else None
     o = tracked_offer(t) if t["ok"] else None
     t["cheapest_any"] = t.get("cheapest")
     t["tracked_found"] = o is not None
@@ -64,13 +72,21 @@ for t in data:
     else:
         cell = f'<span class="fc">not in Google results on {short}</span>'
     s = re.sub(rf"<!--P_{t['trip']}-->.*?<!--/P_{t['trip']}-->", f"<!--P_{t['trip']}-->{cell}<!--/P_{t['trip']}-->", s, flags=re.S)
+    # Price meter: tracked flight's price vs the average of all Google offers for those dates
+    if t["price_avg"]:
+        val = t["cheapest"]["price"] if t["ok"] else ""
+        meter = (f'<div class="meter" data-kind="eur" data-leg="Round trip" data-val="{val}" data-avg="{t["price_avg"]}" '
+                 f'data-min="{t["price_min"]}" data-max="{t["price_max"]}"></div>')
+    else:
+        meter = '<span class="fc">no Google results today</span>'
+    s = re.sub(rf"<!--M_{t['trip']}-->.*?<!--/M_{t['trip']}-->", f"<!--M_{t['trip']}-->{meter}<!--/M_{t['trip']}-->", s, flags=re.S)
 
 # 2) Today's check = copy of the tracked table (with the new prices)
 start = s.index("<h2>Price-tracked trips (checked daily)</h2>")
 tbl0 = s.index("<table>", start)
 tbl1 = s.index("</table>", tbl0) + len("</table>")
 table = s[tbl0:tbl1]
-table = re.sub(r"<!--/?P_[A-E]-->", "", table)  # markers only once in the page
+table = re.sub(r"<!--/?[PM]_[A-E]-->", "", table)  # markers only once in the page
 ok = [t for t in data if t["ok"]]
 best = min(ok, key=lambda t: t["cheapest"]["price"])
 name = {"LIS": "Lisbon", "OPO": "Porto"}

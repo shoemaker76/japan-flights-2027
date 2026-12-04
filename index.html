@@ -35,7 +35,7 @@
   th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
   th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); font-weight: 600; }
   tr:last-child td { border-bottom: 0; }
-  td:nth-child(6) { min-width: 210px; }
+  td:nth-child(6), td:nth-child(7) { min-width: 210px; }
   td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
   .price { font-weight: 700; }
   .price .fc { display:block; font-weight:400; font-size:.78em; opacity:.7; white-space:nowrap; }
@@ -105,10 +105,11 @@
     <span>Days in Japan = from the day you land to the day you fly home</span>
   </div>
   <!--TODAY--><div class="best" style="border-left-color:var(--good)"><p><strong>Today's check · 4 Dec 2026</strong> — the tracked trips with today's Google Flights prices (EUR). Lowest: <strong>€948</strong> · Lisbon 22 Apr.</p><div class="scroll"><table>
-    <thead><tr><th>From</th><th>Outbound</th><th>Return</th><th>Price today</th><th>Alert at</th><th>Flights</th><th>Flight time</th><th>Layovers</th><th>Flight time vs average</th><th>Days in Japan</th><th>Link</th></tr></thead>
+    <thead><tr><th>From</th><th>Outbound</th><th>Return</th><th>Price today</th><th>Alert at</th><th>Price vs average</th><th>Flights</th><th>Flight time</th><th>Layovers</th><th>Flight time vs average</th><th>Days in Japan</th><th>Link</th></tr></thead>
     <tbody>
       <tr><td>Lisbon</td><td class="num">Thu 1 Apr</td><td class="num">Tue 20 Apr</td>
         <td class="num price"><span class="gf">from €973</span><span class="fc">Google Flights · 4 Dec</span></td><td class="num">€960</td>
+        <td><div class="meter" data-kind="eur" data-leg="Round trip" data-val="973" data-avg="1484" data-min="973" data-max="2697"></div></td>
         <td>British Airways · Basic Economy · carry-on only<br><span class="fn">BA507+BA7 · lands HND 3 Apr 07:00<br>BA8+BA508 · leaves HND 20 Apr 08:55</span></td>
         <td class="dur"><div class="dl"><span>→ Japan</span><b>28h 15m</b></div><div class="dl"><span>→ Home</span><b>22h 15m</b></div><div class="dl tot"><span>Total</span>50h 30m</div></td>
         <td class="layover"><div class="leg">→ Japan</div><span class="lo night" title="London (LHR), 11h 55m connection · overnight"><b>11h 55m</b> in London <span class="fn">LHR</span> · overnight</span><div class="leg">→ home</div><span class="lo ok" title="London (LHR), 4h 35m connection"><b>4h 35m</b> in London <span class="fn">LHR</span></span></td>
@@ -117,6 +118,7 @@
         <td><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20TYO%20on%202027-04-01%20through%202027-04-20%20economy">Google Flights ↗</a></td></tr>
       <tr><td>Lisbon</td><td class="num">Thu 8 Apr</td><td class="num">Tue 27 Apr</td>
         <td class="num price"><span class="gf">from €973</span><span class="fc">Google Flights · 4 Dec</span></td><td class="num">€960</td>
+        <td><div class="meter" data-kind="eur" data-leg="Round trip" data-val="973" data-avg="1287" data-min="973" data-max="1732"></div></td>
         <td>British Airways · Basic Economy · carry-on only<br><span class="fn">BA507+BA7 · lands HND 10 Apr 07:00<br>BA6+BA500 · leaves HND 27 Apr 13:05</span></td>
         <td class="dur"><div class="dl"><span>→ Japan</span><b>28h 15m</b></div><div class="dl"><span>→ Home</span><b>29h 00m</b></div><div class="dl tot"><span>Total</span>57h 15m</div></td>
         <td class="layover"><div class="leg">→ Japan</div><span class="lo night" title="London (LHR), 11h 55m connection · overnight"><b>11h 55m</b> in London <span class="fn">LHR</span> · overnight</span><div class="leg">→ home</div><span class="lo night" title="London (LHR), 11h 25m connection · overnight"><b>11h 25m</b> in London <span class="fn">LHR</span> · overnight</span></td>
@@ -125,6 +127,7 @@
         <td><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20TYO%20on%202027-04-08%20through%202027-04-27%20economy">Google Flights ↗</a></td></tr>
       <tr><td>Lisbon</td><td class="num">Thu 15 Apr</td><td class="num">Tue 4 May</td>
         <td class="num price"><span class="fc">not in Google results on 4 Dec</span></td><td class="num">€936</td>
+        <td><div class="meter" data-kind="eur" data-leg="Round trip" data-val="" data-avg="1151" data-min="1051" data-max="1770"></div></td>
         <td>British Airways · Basic Economy · carry-on only<br><span class="fn">BA507+BA7 · lands HND 17 Apr 07:00<br>BA8+BA508 · leaves HND 4 May 08:55</span></td>
         <td class="dur"><div class="dl"><span>→ Japan</span><b>28h 15m</b></div><div class="dl"><span>→ Home</span><b>22h 15m</b></div><div class="dl tot"><span>Total</span>50h 30m</div></td>
         <td class="layover"><div class="leg">→ Japan</div><span class="lo night" title="London (LHR), 11h 55m connection · overnight"><b>11h 55m</b> in London <span class="fn">LHR</span> · overnight</span><div class="leg">→ home</div><span class="lo ok" title="London (LHR), 4h 35m connection"><b>4h 35m</b> in London <span class="fn">LHR</span></span></td>
@@ -133,6 +136,7 @@
         <td><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20TYO%20on%202027-04-15%20through%202027-05-04%20economy">Google Flights ↗</a></td></tr>
       <tr><td>Lisbon</td><td class="num">Thu 22 Apr</td><td class="num">Tue 11 May</td>
         <td class="num price"><span class="gf">from €948</span><span class="fc">Google Flights · 4 Dec</span></td><td class="num">€936</td>
+        <td><div class="meter" data-kind="eur" data-leg="Round trip" data-val="948" data-avg="1140" data-min="948" data-max="1939"></div></td>
         <td>British Airways · Basic Economy · carry-on only<br><span class="fn">BA509+BA5 · dep 07:20, lands HND 23 Apr 10:55<br>BA6+BA500 · leaves HND 11 May 13:05</span></td>
         <td class="dur"><div class="dl"><span>→ Japan</span><b>19h 35m</b></div><div class="dl"><span>→ Home</span><b>29h 00m</b></div><div class="dl tot"><span>Total</span>48h 35m</div></td>
         <td class="layover"><div class="leg">→ Japan</div><span class="lo ok" title="London (LHR), 2h 45m connection"><b>2h 45m</b> in London <span class="fn">LHR</span></span><div class="leg">→ home</div><span class="lo night" title="London (LHR), 11h 25m connection · overnight"><b>11h 25m</b> in London <span class="fn">LHR</span> · overnight</span></td>
@@ -141,6 +145,7 @@
         <td><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20TYO%20on%202027-04-22%20through%202027-05-11%20economy">Google Flights ↗</a></td></tr>
       <tr><td>Porto</td><td class="num">Thu 15 Apr</td><td class="num">Tue 4 May</td>
         <td class="num price"><span class="gf">from €1,033</span> <span class="tag d18">under alert</span><span class="fc">Google Flights · 4 Dec</span></td><td class="num">€1,140</td>
+        <td><div class="meter" data-kind="eur" data-leg="Round trip" data-val="1033" data-avg="1206" data-min="1033" data-max="1647"></div></td>
         <td>Lufthansa / ANA · Economy · checked bag included<br><span class="fn">LH1789+NH218 · dep 06:20, lands HND 16 Apr 06:55<br>LH711+LH1178 · leaves NRT 4 May 11:20</span></td>
         <td class="dur"><div class="dl"><span>→ Japan</span><b>16h 35m</b></div><div class="dl"><span>→ Home</span><b>19h 40m</b></div><div class="dl tot"><span>Total</span>36h 15m</div></td>
         <td class="layover"><div class="leg">→ Japan</div><span class="lo tight" title="Munich (MUC), 1h 05m connection · tight"><b>1h 05m</b> in Munich <span class="fn">MUC</span> · tight</span><div class="leg">→ home</div><span class="lo ok" title="Frankfurt (FRA), 2h 30m connection"><b>2h 30m</b> in Frankfurt <span class="fn">FRA</span></span></td>
@@ -160,10 +165,11 @@
   <h2>Price-tracked trips (checked daily)</h2>
   <div class="scroll">
   <table>
-    <thead><tr><th>From</th><th>Outbound</th><th>Return</th><th>Price today</th><th>Alert at</th><th>Flights</th><th>Flight time</th><th>Layovers</th><th>Flight time vs average</th><th>Days in Japan</th><th>Link</th></tr></thead>
+    <thead><tr><th>From</th><th>Outbound</th><th>Return</th><th>Price today</th><th>Alert at</th><th>Price vs average</th><th>Flights</th><th>Flight time</th><th>Layovers</th><th>Flight time vs average</th><th>Days in Japan</th><th>Link</th></tr></thead>
     <tbody>
       <tr><td>Lisbon</td><td class="num">Thu 1 Apr</td><td class="num">Tue 20 Apr</td>
         <td class="num price"><!--P_A--><span class="gf">from €973</span><span class="fc">Google Flights · 4 Dec</span><!--/P_A--></td><td class="num">€960</td>
+        <td><!--M_A--><div class="meter" data-kind="eur" data-leg="Round trip" data-val="973" data-avg="1484" data-min="973" data-max="2697"></div><!--/M_A--></td>
         <td>British Airways · Basic Economy · carry-on only<br><span class="fn">BA507+BA7 · lands HND 3 Apr 07:00<br>BA8+BA508 · leaves HND 20 Apr 08:55</span></td>
         <td class="dur"><div class="dl"><span>→ Japan</span><b>28h 15m</b></div><div class="dl"><span>→ Home</span><b>22h 15m</b></div><div class="dl tot"><span>Total</span>50h 30m</div></td>
         <td class="layover"><div class="leg">→ Japan</div><span class="lo night" title="London (LHR), 11h 55m connection · overnight"><b>11h 55m</b> in London <span class="fn">LHR</span> · overnight</span><div class="leg">→ home</div><span class="lo ok" title="London (LHR), 4h 35m connection"><b>4h 35m</b> in London <span class="fn">LHR</span></span></td>
@@ -172,6 +178,7 @@
         <td><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20TYO%20on%202027-04-01%20through%202027-04-20%20economy">Google Flights ↗</a></td></tr>
       <tr><td>Lisbon</td><td class="num">Thu 8 Apr</td><td class="num">Tue 27 Apr</td>
         <td class="num price"><!--P_B--><span class="gf">from €973</span><span class="fc">Google Flights · 4 Dec</span><!--/P_B--></td><td class="num">€960</td>
+        <td><!--M_B--><div class="meter" data-kind="eur" data-leg="Round trip" data-val="973" data-avg="1287" data-min="973" data-max="1732"></div><!--/M_B--></td>
         <td>British Airways · Basic Economy · carry-on only<br><span class="fn">BA507+BA7 · lands HND 10 Apr 07:00<br>BA6+BA500 · leaves HND 27 Apr 13:05</span></td>
         <td class="dur"><div class="dl"><span>→ Japan</span><b>28h 15m</b></div><div class="dl"><span>→ Home</span><b>29h 00m</b></div><div class="dl tot"><span>Total</span>57h 15m</div></td>
         <td class="layover"><div class="leg">→ Japan</div><span class="lo night" title="London (LHR), 11h 55m connection · overnight"><b>11h 55m</b> in London <span class="fn">LHR</span> · overnight</span><div class="leg">→ home</div><span class="lo night" title="London (LHR), 11h 25m connection · overnight"><b>11h 25m</b> in London <span class="fn">LHR</span> · overnight</span></td>
@@ -180,6 +187,7 @@
         <td><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20TYO%20on%202027-04-08%20through%202027-04-27%20economy">Google Flights ↗</a></td></tr>
       <tr><td>Lisbon</td><td class="num">Thu 15 Apr</td><td class="num">Tue 4 May</td>
         <td class="num price"><!--P_C--><span class="fc">not in Google results on 4 Dec</span><!--/P_C--></td><td class="num">€936</td>
+        <td><!--M_C--><div class="meter" data-kind="eur" data-leg="Round trip" data-val="" data-avg="1151" data-min="1051" data-max="1770"></div><!--/M_C--></td>
         <td>British Airways · Basic Economy · carry-on only<br><span class="fn">BA507+BA7 · lands HND 17 Apr 07:00<br>BA8+BA508 · leaves HND 4 May 08:55</span></td>
         <td class="dur"><div class="dl"><span>→ Japan</span><b>28h 15m</b></div><div class="dl"><span>→ Home</span><b>22h 15m</b></div><div class="dl tot"><span>Total</span>50h 30m</div></td>
         <td class="layover"><div class="leg">→ Japan</div><span class="lo night" title="London (LHR), 11h 55m connection · overnight"><b>11h 55m</b> in London <span class="fn">LHR</span> · overnight</span><div class="leg">→ home</div><span class="lo ok" title="London (LHR), 4h 35m connection"><b>4h 35m</b> in London <span class="fn">LHR</span></span></td>
@@ -188,6 +196,7 @@
         <td><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20TYO%20on%202027-04-15%20through%202027-05-04%20economy">Google Flights ↗</a></td></tr>
       <tr><td>Lisbon</td><td class="num">Thu 22 Apr</td><td class="num">Tue 11 May</td>
         <td class="num price"><!--P_D--><span class="gf">from €948</span><span class="fc">Google Flights · 4 Dec</span><!--/P_D--></td><td class="num">€936</td>
+        <td><!--M_D--><div class="meter" data-kind="eur" data-leg="Round trip" data-val="948" data-avg="1140" data-min="948" data-max="1939"></div><!--/M_D--></td>
         <td>British Airways · Basic Economy · carry-on only<br><span class="fn">BA509+BA5 · dep 07:20, lands HND 23 Apr 10:55<br>BA6+BA500 · leaves HND 11 May 13:05</span></td>
         <td class="dur"><div class="dl"><span>→ Japan</span><b>19h 35m</b></div><div class="dl"><span>→ Home</span><b>29h 00m</b></div><div class="dl tot"><span>Total</span>48h 35m</div></td>
         <td class="layover"><div class="leg">→ Japan</div><span class="lo ok" title="London (LHR), 2h 45m connection"><b>2h 45m</b> in London <span class="fn">LHR</span></span><div class="leg">→ home</div><span class="lo night" title="London (LHR), 11h 25m connection · overnight"><b>11h 25m</b> in London <span class="fn">LHR</span> · overnight</span></td>
@@ -196,6 +205,7 @@
         <td><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20TYO%20on%202027-04-22%20through%202027-05-11%20economy">Google Flights ↗</a></td></tr>
       <tr><td>Porto</td><td class="num">Thu 15 Apr</td><td class="num">Tue 4 May</td>
         <td class="num price"><!--P_E--><span class="gf">from €1,033</span> <span class="tag d18">under alert</span><span class="fc">Google Flights · 4 Dec</span><!--/P_E--></td><td class="num">€1,140</td>
+        <td><!--M_E--><div class="meter" data-kind="eur" data-leg="Round trip" data-val="1033" data-avg="1206" data-min="1033" data-max="1647"></div><!--/M_E--></td>
         <td>Lufthansa / ANA · Economy · checked bag included<br><span class="fn">LH1789+NH218 · dep 06:20, lands HND 16 Apr 06:55<br>LH711+LH1178 · leaves NRT 4 May 11:20</span></td>
         <td class="dur"><div class="dl"><span>→ Japan</span><b>16h 35m</b></div><div class="dl"><span>→ Home</span><b>19h 40m</b></div><div class="dl tot"><span>Total</span>36h 15m</div></td>
         <td class="layover"><div class="leg">→ Japan</div><span class="lo tight" title="Munich (MUC), 1h 05m connection · tight"><b>1h 05m</b> in Munich <span class="fn">MUC</span> · tight</span><div class="leg">→ home</div><span class="lo ok" title="Frankfurt (FRA), 2h 30m connection"><b>2h 30m</b> in Frankfurt <span class="fn">FRA</span></span></td>
@@ -290,6 +300,7 @@
   <h2>Notes</h2>
   <ul class="notes">
     <li><strong>How to read the flight time meter:</strong> each trip has two meters: one for the flight to Japan and one for the flight home. The black centre line is the average time for that direction and date, door to door including the connection. The scale runs from 40% faster on the left to 40% slower on the right, with a tick every 10%. The labels under the scale show each mark in hours. The black needle is this flight's time. A <span style="color:var(--good)">green bar</span> means faster than average and a <span style="color:var(--bad)">red bar</span> means slower. The thin grey band covers the fastest to slowest offer flightclaw found that day, shown above the bar. Hover over any part for its exact value.</li>
+    <li><strong>How to read the price meter:</strong> it works like the flight time meter. The black centre line is the average round-trip price of all the flights Google Flights lists that morning for those dates. The scale runs from 40% cheaper on the left to 40% pricier on the right. The thin grey band covers the cheapest to the most expensive of those flights, and the black needle is today's price of the tracked flight. A <span style="color:var(--good)">green bar</span> means cheaper than average and a <span style="color:var(--bad)">red bar</span> means pricier. It is updated every morning with the prices.</li>
     <li>For tracked trips and their faster alternatives, the average is taken over the 15 cheapest offers flightclaw returned for that date: <br>To Japan: 1 Apr 27h 12m · 8 Apr 24h 39m · 15 Apr (LIS) 22h 54m · 22 Apr 21h 53m · 15 Apr (OPO) 20h 36m.<br>Home: 20 Apr 29h 19m · 27 Apr 31h 08m · 4 May (LIS) 29h 22m · 11 May 24h 30m · 4 May (OPO) 23h 36m.</li>
     <li>* Untracked options are compared with the average across all 75 offers above, which is 23h 27m to Japan and 27h 35m home.</li>
     <li><strong>Layovers:</strong> the time between landing and taking off at the connecting airport, in local times. <span style="color:var(--warn)">Overnight</span> connections (London, Munich, Zurich, Warsaw) mean a night at or near the airport. A hotel is not included. <span style="color:var(--bad)">Tight</span> marks connections under 1h 15m. Each one is on a single ticket, so if the first flight is late the airline must rebook you. Layovers for the 1 Apr and 8 Apr British Airways trips come from the same flights on 15 Apr, which have identical schedules.</li>
@@ -306,31 +317,41 @@
   const MAX = 0.40;                       // scale runs from −40% to +40% of the average
   const hm = m => { m = Math.round(Math.abs(m)); return Math.floor(m / 60) + 'h ' + String(m % 60).padStart(2, '0') + 'm'; };
   const sgn = (v, s) => (v < 0 ? '−' : '+') + s;
-  const pos = (v, avg) => 50 + Math.max(-1, Math.min(1, (v - avg) / avg / MAX)) * 50;   // minutes → % across the bar
+  const pos = (v, avg) => 50 + Math.max(-1, Math.min(1, (v - avg) / avg / MAX)) * 50;   // value → % across the bar
+  const eur = v => '€' + Math.round(Math.abs(v)).toLocaleString('en-GB');
   document.querySelectorAll('.meter').forEach(el => {
-    const mins = +el.dataset.mins, avg = +el.dataset.avg, lo = +el.dataset.min, hi = +el.dataset.max;
-    const diff = mins - avg, pct = diff / avg, p = Math.abs(Math.round(pct * 100));
-    const cls = diff <= 0 ? 'fast' : 'slow', word = diff <= 0 ? 'faster' : 'slower';
-    const x = pos(mins, avg), clipped = Math.abs(pct) > MAX;
+    // Time meters use data-mins; price meters (data-kind="eur") use data-val. Same scale: −40% … +40% of the average.
+    const money = el.dataset.kind === 'eur';
+    const f = money ? eur : hm;
+    const W = money ? { lo: 'cheapest', hi: 'priciest', good: 'cheaper', bad: 'pricier', what: 'This flight' }
+                    : { lo: 'fastest', hi: 'slowest', good: 'faster', bad: 'slower', what: 'This flight' };
+    const raw = money ? el.dataset.val : el.dataset.mins;
+    const avg = +el.dataset.avg, lo = +el.dataset.min, hi = +el.dataset.max;
+    const has = raw !== undefined && raw !== '';
+    const val = has ? +raw : avg;
+    const diff = val - avg, pct = diff / avg, p = Math.abs(Math.round(pct * 100));
+    const cls = diff <= 0 ? 'fast' : 'slow', word = diff <= 0 ? W.good : W.bad;
+    const x = pos(val, avg), clipped = Math.abs(pct) > MAX;
     const fill = diff <= 0 ? `left:${x}%;width:${50 - x}%` : `left:50%;width:${x - 50}%`;
     let ticks = '', scale = '';
     for (let t = -40; t <= 40; t += 10) {
       const at = 50 + (t / 40) * 50, major = t % 20 === 0;
       ticks += `<i class="${major ? 'major' : ''}" style="left:${at}%"></i>`;
-      if (major) scale += `<span style="left:${at}%">${t === 0 ? '<b>avg</b>' : (t > 0 ? '+' : '−') + Math.abs(t) + '%'}<br>${hm(avg * (1 + t / 100))}</span>`;
+      if (major) scale += `<span style="left:${at}%">${t === 0 ? '<b>avg</b>' : (t > 0 ? '+' : '−') + Math.abs(t) + '%'}<br>${f(avg * (1 + t / 100))}</span>`;
     }
     el.innerHTML =
       `<div class="legname">${el.dataset.leg || ''}</div>` +
-      `<div class="head"><span>fastest <b>${hm(lo)}</b></span><span>avg <b>${hm(avg)}</b></span><span>slowest <b>${hm(hi)}</b></span></div>` +
-      `<div class="bar" role="meter" aria-valuemin="-40" aria-valuemax="40" aria-valuenow="${Math.round(pct * 100)}" aria-label="${hm(mins)}, ${p}% ${word} than the ${hm(avg)} average">` +
-        `<div class="range" style="left:${pos(lo, avg)}%;width:${pos(hi, avg) - pos(lo, avg)}%" title="Range of offers: ${hm(lo)} – ${hm(hi)}"></div>` +
-        `<div class="fill ${cls}" style="${fill}"></div>` +
-        `<div class="mid" title="Average ${hm(avg)}"></div>` +
-        `<div class="needle" style="left:${x}%" title="This flight ${hm(mins)}"></div>` +
+      `<div class="head"><span>${W.lo} <b>${f(lo)}</b></span><span>avg <b>${f(avg)}</b></span><span>${W.hi} <b>${f(hi)}</b></span></div>` +
+      `<div class="bar" role="meter" aria-valuemin="-40" aria-valuemax="40" aria-valuenow="${has ? Math.round(pct * 100) : 0}" aria-label="${has ? `${f(val)}, ${p}% ${word} than the ${f(avg)} average` : `average ${f(avg)}`}">` +
+        `<div class="range" style="left:${pos(lo, avg)}%;width:${pos(hi, avg) - pos(lo, avg)}%" title="Range of offers: ${f(lo)} – ${f(hi)}"></div>` +
+        (has ? `<div class="fill ${cls}" style="${fill}"></div>` : '') +
+        `<div class="mid" title="Average ${f(avg)}"></div>` +
+        (has ? `<div class="needle" style="left:${x}%" title="${W.what} ${f(val)}"></div>` : '') +
       `</div>` +
       `<div class="ticks">${ticks}</div>` +
       `<div class="scale">${scale}</div>` +
-      `<div class="lbl ${cls}">${hm(mins)} · ${sgn(diff, hm(diff))} (${sgn(diff, p + '%')}) ${word} <small>than avg${clipped ? ', off the scale' : ''}</small></div>`;
+      (has ? `<div class="lbl ${cls}">${f(val)} · ${sgn(diff, f(diff))} (${sgn(diff, p + '%')}) ${word} <small>than avg${clipped ? ', off the scale' : ''}</small></div>`
+           : `<div class="lbl"><small>tracked flight not in today's results</small></div>`);
   });
 </script>
 </body>
