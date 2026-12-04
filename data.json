@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:21",
+ "updated": "2026-12-04T11:54",
  "date": "2026-12-04",
  "trips": [
   {
@@ -205,8 +205,9 @@
     ]
    },
    "tracked_found": true,
-   "price_avg": 1484,
-   "price_min": 973,
+   "price_days": 2,
+   "price_avg": 1446,
+   "price_min": 951,
    "price_max": 2697
   },
   {
@@ -403,7 +404,8 @@
     ]
    },
    "tracked_found": true,
-   "price_avg": 1287,
+   "price_days": 2,
+   "price_avg": 1316,
    "price_min": 973,
    "price_max": 1732
   },
@@ -558,8 +560,9 @@
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20TYO%20on%202027-04-15%20through%202027-05-04%20economy&curr=EUR&hl=en&gl=PT",
    "cheapest_any": null,
    "tracked_found": false,
-   "price_avg": 1151,
-   "price_min": 1051,
+   "price_days": 2,
+   "price_avg": 1146,
+   "price_min": 983,
    "price_max": 1770
   },
   {
@@ -711,7 +714,8 @@
     ]
    },
    "tracked_found": true,
-   "price_avg": 1140,
+   "price_days": 2,
+   "price_avg": 1142,
    "price_min": 948,
    "price_max": 1939
   },
@@ -888,7 +892,8 @@
     ]
    },
    "tracked_found": true,
-   "price_avg": 1206,
+   "price_days": 2,
+   "price_avg": 1202,
    "price_min": 1033,
    "price_max": 1647
   }

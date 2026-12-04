@@ -33,8 +33,22 @@ def tracked_offer(t):
             return o
     return None
 
+# Price history: every offer Google listed (all airlines), per day and trip. The price meter's
+# average/range use all prices from the last 30 days.
+WINDOW = 30
+try:
+    history = json.load(open("history.json", encoding="utf-8"))
+except FileNotFoundError:
+    history = {}
+today_prices = {t["trip"]: sorted(x["price"] for x in t["offers"]) for t in data if t.get("offers")}
+if today_prices:
+    history[now.date().isoformat()] = today_prices
+cutoff = (now.date() - datetime.timedelta(days=WINDOW - 1)).isoformat()
+window_days = sorted(d for d in history if d >= cutoff)
+
 for t in data:
-    prices = [x["price"] for x in t.get("offers", [])]
+    prices = [p for d in window_days for p in history[d].get(t["trip"], [])]
+    t["price_days"] = sum(1 for d in window_days if history[d].get(t["trip"]))
     t["price_avg"] = round(sum(prices) / len(prices)) if prices else None
     t["price_min"] = min(prices) if prices else None
     t["price_max"] = max(prices) if prices else None
@@ -75,7 +89,9 @@ for t in data:
     # Price meter: tracked flight's price vs the average of all Google offers for those dates
     if t["price_avg"]:
         val = t["cheapest"]["price"] if t["ok"] else ""
-        meter = (f'<div class="meter" data-kind="eur" data-leg="Round trip" data-val="{val}" data-avg="{t["price_avg"]}" '
+        nd = t["price_days"]
+        leg = f'Round trip · avg of last {nd} day{"s" if nd != 1 else ""}' if nd < WINDOW else f"Round trip · 30-day avg"
+        meter = (f'<div class="meter" data-kind="eur" data-leg="{leg}" data-val="{val}" data-avg="{t["price_avg"]}" '
                  f'data-min="{t["price_min"]}" data-max="{t["price_max"]}"></div>')
     else:
         meter = '<span class="fc">no Google results today</span>'
@@ -99,6 +115,7 @@ s = re.sub(r"<!--TODAY-->.*?<!--/TODAY-->", f"<!--TODAY-->{box}<!--/TODAY-->", s
 s = re.sub(r"<!--UPD-->.*?<!--/UPD-->", f"<!--UPD-->{day}<!--/UPD-->", s, flags=re.S)
 
 open("index.html", "w", encoding="utf-8").write(s)
+json.dump(dict(sorted(history.items())), open("history.json", "w", encoding="utf-8"), indent=1)
 json.dump({"updated": now.isoformat(timespec="minutes"), "date": now.date().isoformat(), "trips": data},
           open("data.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("updated", day)
