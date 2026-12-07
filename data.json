@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T16:32+00:00",
- "date": "2026-12-06",
+ "updated": "2026-12-07T20:57+00:00",
+ "date": "2026-12-07",
  "trips": [
   {
    "trip": "A",
@@ -10,7 +10,7 @@
    "alert_eur": 960,
    "ok": true,
    "pages_fetched": 3,
-   "n_offers": 19,
+   "n_offers": 12,
    "offers": [
     {
      "price": 1007,
@@ -35,7 +35,7 @@
      ]
     },
     {
-     "price": 1273,
+     "price": 1281,
      "airline": "British Airways",
      "dep": "7:20 AM",
      "arrives": "10:55 AM April 2",
@@ -79,17 +79,6 @@
      ]
     },
     {
-     "price": 1373,
-     "airline": "Lufthansa",
-     "dep": "6:15 AM",
-     "arrives": "7:50 AM April 2",
-     "to_japan_min": 1055,
-     "stops": "1 stop",
-     "layovers": [
-      "2 hr 10 min Munich International Airport"
-     ]
-    },
-    {
      "price": 1377,
      "airline": "SWISS",
      "dep": "5:55 AM",
@@ -101,36 +90,14 @@
      ]
     },
     {
-     "price": 1379,
-     "airline": "Lufthansa",
-     "dep": "7:25 AM",
-     "arrives": "9:45 AM April 2",
-     "to_japan_min": 1100,
-     "stops": "1 stop",
-     "layovers": [
-      "2 hr 35 min Frankfurt Airport"
-     ]
-    },
-    {
-     "price": 1388,
+     "price": 1383,
      "airline": "Lufthansa and ANA",
-     "dep": "12:35 PM",
-     "arrives": "4:55 PM April 2",
-     "to_japan_min": 1220,
+     "dep": "6:15 AM",
+     "arrives": "6:55 AM April 2",
+     "to_japan_min": 1000,
      "stops": "1 stop",
      "layovers": [
-      "4 hr 5 min Frankfurt Airport"
-     ]
-    },
-    {
-     "price": 1390,
-     "airline": "Lufthansa",
-     "dep": "7:25 AM",
-     "arrives": "9:30 AM April 2",
-     "to_japan_min": 1085,
-     "stops": "1 stop",
-     "layovers": [
-      "2 hr 15 min Frankfurt Airport"
+      "55 min Munich International Airport"
      ]
     },
     {
@@ -145,25 +112,14 @@
      ]
     },
     {
-     "price": 1413,
-     "airline": "LOT",
-     "dep": "2:30 PM",
-     "arrives": "6:35 PM April 2",
-     "to_japan_min": 1205,
+     "price": 1390,
+     "airline": "Lufthansa",
+     "dep": "7:25 AM",
+     "arrives": "9:30 AM April 2",
+     "to_japan_min": 1085,
      "stops": "1 stop",
      "layovers": [
-      "3 hr 15 min Warsaw Chopin Airport"
-     ]
-    },
-    {
-     "price": 1445,
-     "airline": "Tap Air Portugal and ITA",
-     "dep": "8:00 AM",
-     "arrives": "10:25 AM April 2",
-     "to_japan_min": 1105,
-     "stops": "1 stop",
-     "layovers": [
-      "2 hr 55 min Leonardo da Vinci International Airport"
+      "2 hr 15 min Frankfurt Airport"
      ]
     },
     {
@@ -178,29 +134,7 @@
      ]
     },
     {
-     "price": 1471,
-     "airline": "Tap Air Portugal and Lufthansa",
-     "dep": "8:20 AM",
-     "arrives": "9:30 AM April 2",
-     "to_japan_min": 1030,
-     "stops": "1 stop",
-     "layovers": [
-      "1 hr 15 min Frankfurt Airport"
-     ]
-    },
-    {
-     "price": 1509,
-     "airline": "Lufthansa and ANA",
-     "dep": "6:15 AM",
-     "arrives": "6:55 AM April 2",
-     "to_japan_min": 1000,
-     "stops": "1 stop",
-     "layovers": [
-      "55 min Munich International Airport"
-     ]
-    },
-    {
-     "price": 1939,
+     "price": 1825,
      "airline": "Turkish Airlines",
      "dep": "5:10 PM",
      "arrives": "7:20 PM April 2",
@@ -209,20 +143,9 @@
      "layovers": [
       "2 hr 25 min Istanbul Airport"
      ]
-    },
-    {
-     "price": 2697,
-     "airline": "British Airways and JAL",
-     "dep": "3:00 PM",
-     "arrives": "5:20 PM April 2",
-     "to_japan_min": 1100,
-     "stops": "1 stop",
-     "layovers": [
-      "1 hr 35 min Heathrow Airport"
-     ]
     }
    ],
-   "avg_to_japan_min": 1237,
+   "avg_to_japan_min": 1307,
    "cheapest": {
     "price": 1007,
     "airline": "British Airways",
@@ -238,10 +161,6 @@
    "under_alert": false,
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20TYO%20on%202027-04-01%20through%202027-04-20%20economy&curr=EUR&hl=en&gl=PT",
    "price_history": [
-    [
-     "2026-10-07",
-     1008
-    ],
     [
      "2026-10-08",
      1008
@@ -480,6 +399,10 @@
     ],
     [
      "2026-12-06",
+     979
+    ],
+    [
+     "2026-12-07",
      1007
     ]
    ],
@@ -489,7 +412,7 @@
    ],
    "price_days": 30,
    "price_src": "google_history",
-   "price_avg": 993,
+   "price_avg": 989,
    "price_min": 939,
    "price_max": 1142,
    "cheapest_any": {
@@ -511,9 +434,9 @@
    "out": "2027-04-08",
    "ret": "2027-04-27",
    "alert_eur": 960,
-   "ok": false,
+   "ok": true,
    "pages_fetched": 3,
-   "n_offers": 11,
+   "n_offers": 12,
    "offers": [
     {
      "price": 973,
@@ -538,6 +461,17 @@
      ]
     },
     {
+     "price": 1143,
+     "airline": "British Airways",
+     "dep": "6:45 PM",
+     "arrives": "7:00 AM April 10",
+     "to_japan_min": 1695,
+     "stops": "1 stop",
+     "layovers": [
+      "11 hr 55 min Heathrow Airport"
+     ]
+    },
+    {
      "price": 1153,
      "airline": "British Airways",
      "dep": "7:20 AM",
@@ -546,6 +480,17 @@
      "stops": "1 stop",
      "layovers": [
       "2 hr 45 min Heathrow Airport"
+     ]
+    },
+    {
+     "price": 1158,
+     "airline": "British Airways and JAL",
+     "dep": "7:20 AM",
+     "arrives": "5:20 PM April 9",
+     "to_japan_min": 1560,
+     "stops": "1 stop",
+     "layovers": [
+      "9 hr Heathrow Airport"
      ]
     },
     {
@@ -593,6 +538,17 @@
      ]
     },
     {
+     "price": 1350,
+     "airline": "KLM",
+     "dep": "5:00 AM",
+     "arrives": "10:25 AM April 9",
+     "to_japan_min": 1285,
+     "stops": "1 stop",
+     "layovers": [
+      "5 hr 5 min Amsterdam Airport Schiphol"
+     ]
+    },
+    {
      "price": 1375,
      "airline": "Lufthansa and ANA",
      "dep": "6:15 AM",
@@ -601,28 +557,6 @@
      "stops": "1 stop",
      "layovers": [
       "55 min Munich International Airport"
-     ]
-    },
-    {
-     "price": 1390,
-     "airline": "Lufthansa",
-     "dep": "7:25 AM",
-     "arrives": "9:30 AM April 9",
-     "to_japan_min": 1085,
-     "stops": "1 stop",
-     "layovers": [
-      "2 hr 15 min Frankfurt Airport"
-     ]
-    },
-    {
-     "price": 1390,
-     "airline": "Tap Air Portugal and Lufthansa",
-     "dep": "8:20 AM",
-     "arrives": "9:30 AM April 9",
-     "to_japan_min": 1030,
-     "stops": "1 stop",
-     "layovers": [
-      "1 hr 15 min Frankfurt Airport"
      ]
     },
     {
@@ -637,16 +571,34 @@
      ]
     }
    ],
-   "avg_to_japan_min": 1256,
-   "cheapest": null,
-   "faster_alt": [],
+   "avg_to_japan_min": 1354,
+   "cheapest": {
+    "price": 1143,
+    "airline": "British Airways",
+    "dep": "6:45 PM",
+    "arrives": "7:00 AM April 10",
+    "to_japan_min": 1695,
+    "stops": "1 stop",
+    "layovers": [
+     "11 hr 55 min Heathrow Airport"
+    ]
+   },
+   "faster_alt": [
+    {
+     "price": 1153,
+     "airline": "British Airways",
+     "dep": "7:20 AM",
+     "arrives": "10:55 AM April 9",
+     "to_japan_min": 1175,
+     "stops": "1 stop",
+     "layovers": [
+      "2 hr 45 min Heathrow Airport"
+     ]
+    }
+   ],
    "under_alert": false,
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20TYO%20on%202027-04-08%20through%202027-04-27%20economy&curr=EUR&hl=en&gl=PT",
    "price_history": [
-    [
-     "2026-10-07",
-     1142
-    ],
     [
      "2026-10-08",
      1142
@@ -886,6 +838,10 @@
     [
      "2026-12-06",
      973
+    ],
+    [
+     "2026-12-07",
+     973
     ]
    ],
    "typical_range": [
@@ -894,7 +850,7 @@
    ],
    "price_days": 30,
    "price_src": "google_history",
-   "price_avg": 982,
+   "price_avg": 979,
    "price_min": 947,
    "price_max": 1078,
    "cheapest_any": {
@@ -908,7 +864,7 @@
      "14 hr 10 min Heathrow Airport"
     ]
    },
-   "tracked_found": false
+   "tracked_found": true
   },
   {
    "trip": "C",
@@ -921,6 +877,17 @@
    "n_offers": 10,
    "offers": [
     {
+     "price": 983,
+     "airline": "Iberia",
+     "dep": "6:35 AM",
+     "arrives": "5:25 PM April 16",
+     "to_japan_min": 1610,
+     "stops": "1 stop",
+     "layovers": [
+      "11 hr 10 min Adolfo Suárez Madrid-Barajas Airport"
+     ]
+    },
+    {
      "price": 1051,
      "airline": "Iberia and Finnair",
      "dep": "6:35 AM",
@@ -930,17 +897,6 @@
      "layovers": [
       "1 hr 15 min Adolfo Suárez Madrid-Barajas Airport",
       "2 hr 20 min Helsinki Airport"
-     ]
-    },
-    {
-     "price": 1052,
-     "airline": "Lufthansa and ANA",
-     "dep": "6:15 AM",
-     "arrives": "6:55 AM April 16",
-     "to_japan_min": 1000,
-     "stops": "1 stop",
-     "layovers": [
-      "55 min Munich International Airport"
      ]
     },
     {
@@ -963,6 +919,17 @@
      "stops": "1 stop",
      "layovers": [
       "1 hr 15 min Frankfurt Airport"
+     ]
+    },
+    {
+     "price": 1098,
+     "airline": "Lufthansa and ANA",
+     "dep": "6:15 AM",
+     "arrives": "6:55 AM April 16",
+     "to_japan_min": 1000,
+     "stops": "1 stop",
+     "layovers": [
+      "55 min Munich International Airport"
      ]
     },
     {
@@ -1010,17 +977,6 @@
      ]
     },
     {
-     "price": 1228,
-     "airline": "Tap Air Portugal and ITA",
-     "dep": "8:00 AM",
-     "arrives": "10:25 AM April 16",
-     "to_japan_min": 1105,
-     "stops": "1 stop",
-     "layovers": [
-      "2 hr 55 min Leonardo da Vinci International Airport"
-     ]
-    },
-    {
      "price": 1656,
      "airline": "Turkish Airlines",
      "dep": "5:10 PM",
@@ -1032,16 +988,12 @@
      ]
     }
    ],
-   "avg_to_japan_min": 1118,
+   "avg_to_japan_min": 1168,
    "cheapest": null,
    "faster_alt": [],
    "under_alert": false,
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20TYO%20on%202027-04-15%20through%202027-05-04%20economy&curr=EUR&hl=en&gl=PT",
    "price_history": [
-    [
-     "2026-10-07",
-     988
-    ],
     [
      "2026-10-08",
      988
@@ -1281,6 +1233,10 @@
     [
      "2026-12-06",
      1051
+    ],
+    [
+     "2026-12-07",
+     983
     ]
    ],
    "typical_range": [
@@ -1293,15 +1249,14 @@
    "price_min": 948,
    "price_max": 1051,
    "cheapest_any": {
-    "price": 1051,
-    "airline": "Iberia and Finnair",
+    "price": 983,
+    "airline": "Iberia",
     "dep": "6:35 AM",
-    "arrives": "1:05 PM April 16",
-    "to_japan_min": 1350,
-    "stops": "2 stops",
+    "arrives": "5:25 PM April 16",
+    "to_japan_min": 1610,
+    "stops": "1 stop",
     "layovers": [
-     "1 hr 15 min Adolfo Suárez Madrid-Barajas Airport",
-     "2 hr 20 min Helsinki Airport"
+     "11 hr 10 min Adolfo Suárez Madrid-Barajas Airport"
     ]
    },
    "tracked_found": false
@@ -1328,6 +1283,17 @@
      ]
     },
     {
+     "price": 983,
+     "airline": "Iberia",
+     "dep": "6:35 AM",
+     "arrives": "5:25 PM April 23",
+     "to_japan_min": 1610,
+     "stops": "1 stop",
+     "layovers": [
+      "11 hr 10 min Adolfo Suárez Madrid-Barajas Airport"
+     ]
+    },
+    {
      "price": 988,
      "airline": "British Airways and JAL",
      "dep": "3:00 PM",
@@ -1336,17 +1302,6 @@
      "stops": "1 stop",
      "layovers": [
       "1 hr 35 min Heathrow Airport"
-     ]
-    },
-    {
-     "price": 1018,
-     "airline": "Tap Air Portugal and Lufthansa",
-     "dep": "8:20 AM",
-     "arrives": "9:30 AM April 23",
-     "to_japan_min": 1030,
-     "stops": "1 stop",
-     "layovers": [
-      "1 hr 15 min Frankfurt Airport"
      ]
     },
     {
@@ -1361,6 +1316,17 @@
      ]
     },
     {
+     "price": 1018,
+     "airline": "Tap Air Portugal and Lufthansa",
+     "dep": "8:20 AM",
+     "arrives": "9:30 AM April 23",
+     "to_japan_min": 1030,
+     "stops": "1 stop",
+     "layovers": [
+      "1 hr 15 min Frankfurt Airport"
+     ]
+    },
+    {
      "price": 1041,
      "airline": "Iberia",
      "dep": "4:45 PM",
@@ -1372,19 +1338,7 @@
      ]
     },
     {
-     "price": 1051,
-     "airline": "Iberia and Finnair",
-     "dep": "6:35 AM",
-     "arrives": "1:05 PM April 23",
-     "to_japan_min": 1350,
-     "stops": "2 stops",
-     "layovers": [
-      "1 hr 15 min Adolfo Suárez Madrid-Barajas Airport",
-      "2 hr 20 min Helsinki Airport"
-     ]
-    },
-    {
-     "price": 1067,
+     "price": 1047,
      "airline": "Lufthansa and ANA",
      "dep": "6:15 AM",
      "arrives": "6:55 AM April 23",
@@ -1406,7 +1360,7 @@
      ]
     },
     {
-     "price": 1104,
+     "price": 1105,
      "airline": "SWISS",
      "dep": "5:55 AM",
      "arrives": "9:15 AM April 23",
@@ -1428,7 +1382,7 @@
      ]
     }
    ],
-   "avg_to_japan_min": 1110,
+   "avg_to_japan_min": 1136,
    "cheapest": {
     "price": 948,
     "airline": "British Airways",
@@ -1444,10 +1398,6 @@
    "under_alert": false,
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20TYO%20on%202027-04-22%20through%202027-05-11%20economy&curr=EUR&hl=en&gl=PT",
    "price_history": [
-    [
-     "2026-10-07",
-     988
-    ],
     [
      "2026-10-08",
      988
@@ -1687,6 +1637,10 @@
     [
      "2026-12-06",
      948
+    ],
+    [
+     "2026-12-07",
+     948
     ]
    ],
    "typical_range": [
@@ -1695,7 +1649,7 @@
    ],
    "price_days": 30,
    "price_src": "google_history",
-   "price_avg": 961,
+   "price_avg": 960,
    "price_min": 948,
    "price_max": 988,
    "cheapest_any": {
@@ -1812,7 +1766,7 @@
      ]
     },
     {
-     "price": 1266,
+     "price": 1263,
      "airline": "KLM",
      "dep": "5:00 AM",
      "arrives": "10:25 AM April 16",
@@ -1872,10 +1826,6 @@
    "under_alert": true,
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20OPO%20to%20TYO%20on%202027-04-15%20through%202027-05-04%20economy&curr=EUR&hl=en&gl=PT",
    "price_history": [
-    [
-     "2026-10-07",
-     996
-    ],
     [
      "2026-10-08",
      996
@@ -2114,6 +2064,10 @@
     ],
     [
      "2026-12-06",
+     1034
+    ],
+    [
+     "2026-12-07",
      1034
     ]
    ],
